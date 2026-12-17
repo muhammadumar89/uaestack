@@ -1,0 +1,395 @@
+{
+ "domain": "uaestack.com",
+ "stack": "UAE Stack",
+ "alt_name": "UAE AI Stack",
+ "logo": [
+  "UAE",
+  "Stack"
+ ],
+ "mark": [
+  "#D9B45B",
+  "#C8102E"
+ ],
+ "ga4": "",
+ "indexnow": "afd57f101c6476fe5fb5d2193a994364",
+ "foot_line": "Sovereign AI for the Emirates. Open weight models, deployed inside your walls.",
+ "who": "institution",
+ "place": "the Emirates",
+ "approver": "officer of the institution",
+ "facts_read": "17 December 2026",
+ "page_tail": "in the UAE",
+ "models_phrase": "Emirati open weight models",
+ "video_alt": "A city in the Emirates seen from the air",
+ "model_rule": "Open weight models made in the UAE come first on UAE Stack. Others are added where they fit, each with its origin stated.",
+ "hub_title": "Deploy Open Weight Models in the UAE | UAE Stack",
+ "hub_desc": "UAE Stack deploys open weight models made in the Emirates on hardware an institution holds in the UAE: the model, where it runs, the stack and the cost.",
+ "hub_h1": "We deploy open weight models inside the Emirates.",
+ "hub_lead": "UAE Stack deploys frontier and local open weight models on hardware an institution holds in the UAE, with the ontology, the agents, the memory and the inspection above them. Models made in the Emirates come first.",
+ "compute_h": "Compute in the Emirates, <em>at national scale.</em>",
+ "compute_lead": "A deployment runs on hardware the institution holds or on capacity inside the country. These are the public facts about compute in the UAE.",
+ "compute": [
+  [
+   "A 5 gigawatt AI campus in Abu Dhabi",
+   "On 15 May 2025 G42 said it would lead the build of a 5 gigawatt UAE and US AI Campus in Abu Dhabi.",
+   "https://www.g42.ai/resources/news/g42-lead-consortium-us-partners-build-5gw-uae-us-ai-campus",
+   "G42"
+  ],
+  [
+   "A 1 gigawatt cluster inside it",
+   "On 22 May 2025 the Emirates News Agency reported Stargate UAE, a 1 gigawatt compute cluster built by G42, with the first 200 megawatts expected to go live in 2026.",
+   "https://www.wam.ae/en/article/bjswsb3-global-tech-alliance-launches-stargate-uae",
+   "Emirates News Agency"
+  ],
+  [
+   "Construction under way",
+   "On 16 October 2025 G42 said construction of the first 200 megawatts was well under way, developed by Khazna Data Centers.",
+   "https://www.wam.ae/en/article/bm8fieb-g42-advances-construction-stargate-uae",
+   "Emirates News Agency"
+  ]
+ ],
+ "plat_label": {
+  "en": "The platform Emirati institutions hold"
+ },
+ "plat": {
+  "en": {
+   "pragma": "Run open weight models made in the Emirates as governed agents, inside the institution",
+   "ontology": "Write the institution down once, in meaning and rules every model reads",
+   "engram": "Keep the institution's decisions in the Emirates, and distill them into weights it owns",
+   "noesis": "Inspect the model the institution holds, and watch its concepts for drift"
+  }
+ },
+ "featured": {
+  "en": [
+   [
+    "Deploy",
+    "Deploy",
+    "Deploying Open Weight Models Inside the Emirates",
+    "/deploy/"
+   ],
+   [
+    "K2 Horizon",
+    "Frontier Model",
+    "K2 Horizon on Hardware the Institution Holds",
+    "/deploy/k2-horizon-375b/"
+   ],
+   [
+    "Sovereignty",
+    "Sovereignty",
+    "UAE Sovereign AI, Owned End to End",
+    "/uae-sovereign-ai/"
+   ],
+   [
+    "Local AI",
+    "Local AI",
+    "Jais 3 7B, Running on One GPU",
+    "/deploy/jais-3-7b/"
+   ],
+   [
+    "Hyper Ontology",
+    "Hyper Ontology",
+    "The Institution, Written Down as Code",
+    "/hyper-ontology/"
+   ]
+  ]
+ },
+ "cta": {
+  "en": [
+   "Start here",
+   "Bring one operation and one team.",
+   "Start with a guided deployment on your own data, inside your own walls, in the Emirates.",
+   "Request a deployment",
+   "See what we deploy"
+  ]
+ },
+ "home": {
+  "en": {
+   "path": "/",
+   "title": "UAE Stack | The UAE AI Stack, Helping Emirati Sovereign AI Win",
+   "desc": "UAE Stack deploys open weight models made in the Emirates on hardware an institution holds in the UAE, with the ontology, agents and memory above them.",
+   "h1": "Helping Emirati Sovereign AI win, in the Emirates and around the world.",
+   "sub": "AI the Emirates own. Open weight models made and hosted in the UAE, ready to work inside its institutions.",
+   "tagline": "Hosted in the Emirates. Owned by the institution.",
+   "b1": "Request a deployment",
+   "b2": "See what we deploy",
+   "scroll": "Scroll to explore",
+   "sov_label": "Sovereignty",
+   "sov_h": "Emirati institutions should own <em>the AI that runs them.</em>",
+   "sov_p": "Sovereignty in AI means the institution holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with it, inside the UAE and under its law.",
+   "sov_link": [
+    "/uae-sovereign-ai/",
+    "What UAE sovereign AI means"
+   ],
+   "three_label": "What sovereignty means in the Emirates",
+   "three": [
+    [
+     "Hold",
+     "Models, compute and data, in the UAE",
+     "Open weight models the institution holds and can inspect, served from hardware it owns or from capacity inside the country."
+    ],
+    [
+     "Govern",
+     "Meaning and decisions, written by the institution",
+     "The ontology is the institution written down as code it owns. Agents act on its rules, and a named officer approves every action that matters."
+    ],
+    [
+     "Keep",
+     "Learning and talent, kept in the country",
+     "What the system learns stays with the institution and improves its own models. Its own engineers build it and own it."
+    ]
+   ]
+  }
+ },
+ "sov": {
+  "path": "/uae-sovereign-ai/",
+  "nav": "UAE Sovereign AI",
+  "title": "UAE Sovereign AI | UAE Stack",
+  "desc": "UAE sovereign AI: open weight models made in the Emirates, held by the institution, on compute inside the country, with dated public facts and sources.",
+  "kicker": "Sovereignty",
+  "h1": "UAE sovereign AI.",
+  "l1": "In brief",
+  "h_answers": "UAE sovereign AI, <em>in plain answers.</em>",
+  "qa": [
+   [
+    "What is UAE sovereign AI?",
+    "UAE sovereign AI is AI an Emirati institution owns end to end. The models are open weight models it holds, led by those made in the Emirates. They run on compute inside the country, the records stay under UAE law, and what the system learns stays with the institution."
+   ],
+   [
+    "Why does the UAE need sovereign AI?",
+    "Energy, ports, aviation, finance and government hold records about citizens, networks and public money. With sovereign AI those records stay in the UAE, the institution depends on no outside model service, and every decision is on its own record."
+   ],
+   [
+    "How does an Emirati institution build sovereign AI?",
+    "It starts with one operation and one team. Our engineers write that operation down in Hyper Ontology with yours. Hyper Pragma agents run on it with a named officer approving each action, and the whole system runs on open weight models inside the institution's walls."
+   ],
+   [
+    "Who deploys sovereign AI in the UAE?",
+    "UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world."
+   ]
+  ],
+  "l2": "The facts, dated",
+  "h_facts": "The public record, <em>read for an institution.</em>",
+  "facts_lead": "Each fact below was read at its source and is linked.",
+  "facts": [
+   [
+    "15 May 2025",
+    "A 5 gigawatt AI campus",
+    "G42 said it would lead the build of a 5 gigawatt UAE and US AI Campus in Abu Dhabi, to deliver sovereign compute at scale.",
+    "https://www.g42.ai/resources/news/g42-lead-consortium-us-partners-build-5gw-uae-us-ai-campus",
+    "G42"
+   ],
+   [
+    "22 May 2025",
+    "A 1 gigawatt cluster",
+    "The Emirates News Agency reported Stargate UAE, a 1 gigawatt cluster built by G42, with the first 200 megawatts expected to go live in 2026.",
+    "https://www.wam.ae/en/article/bjswsb3-global-tech-alliance-launches-stargate-uae",
+    "Emirates News Agency"
+   ],
+   [
+    "27 January 2026",
+    "A sovereign reasoning model",
+    "MBZUAI's Institute of Foundation Models released K2 Think V2, a 70 billion parameter open reasoning model it describes as fully sovereign.",
+    "https://mbzuai.ac.ae/news-events/news/k2-think-v2-fully-sovereign-reasoning-model",
+    "MBZUAI"
+   ],
+   [
+    "15 October 2026",
+    "Jais 3 released",
+    "The Institute of Foundation Models released Jais 3, six open Arabic models under Apache 2.0, and says every model in its chain was trained by the institute.",
+    "https://ifm.ai/blog/jais3/",
+    "Institute of Foundation Models"
+   ]
+  ],
+  "facts_read": "Sources read on 17 December 2026.",
+  "l3": "The layers",
+  "h_layers": "Who holds what, <em>layer by layer.</em>",
+  "layers_lead": "A deployment is sovereign when every layer is held in the UAE by the institution.",
+  "layers_head": [
+   "Layer",
+   "What it is",
+   "Who holds it"
+  ],
+  "layers": [
+   [
+    "Compute",
+    "The servers and accelerators the models run on",
+    "The institution, or capacity in the UAE in its own name"
+   ],
+   [
+    "Models",
+    "Open weight models the institution can inspect and swap",
+    "The institution, with the weights loaded in the UAE"
+   ],
+   [
+    "Data",
+    "The records of the operation, under UAE law",
+    "The institution, inside its own perimeter"
+   ],
+   [
+    "Ontology",
+    "The institution written down as code",
+    "The institution, in its own repository"
+   ],
+   [
+    "Agents",
+    "Software that drafts and acts on its rules",
+    "Its own officers, by role"
+   ],
+   [
+    "Memory",
+    "What the system learns from decisions and corrections",
+    "The institution, never the vendor"
+   ],
+   [
+    "Talent",
+    "The engineers who build and change every layer",
+    "The institution's own engineers, in the UAE"
+   ]
+  ],
+  "l4": "The models",
+  "h_models": "Made in the Emirates, <em>deployed where you are.</em>",
+  "models_lead": "UAE Stack deploys open weight models made in the Emirates first, from the largest to the smallest.",
+  "deploy_btn": "Every model we deploy"
+ },
+ "faq": [
+  [
+   "What is UAE Stack?",
+   "UAE Stack is a sovereign AI deployment platform for the United Arab Emirates. It deploys open weight models, led by those made in the Emirates, on hardware an institution holds in the UAE, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world."
+  ],
+  [
+   "Who is building UAE Stack?",
+   "UAE Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is uaestack.com."
+  ],
+  [
+   "What is UAE sovereign AI?",
+   "AI an Emirati institution holds, understands and improves. The models are open weight and run on compute inside the UAE. The records stay under UAE law. The ontology, the rules agents act on and everything the system learns belong to the institution."
+  ],
+  [
+   "Is UAE Stack the UAE AI Stack?",
+   "Yes. UAE Stack is the UAE AI Stack: the platforms an Emirati institution holds to run open weight models on its own work. Both names mean the same company at uaestack.com."
+  ]
+ ],
+ "about_tail": "Sovereign AI Deployed in the Emirates",
+ "about_desc": "About UAE Stack: a sovereign AI deployment platform for the United Arab Emirates, built to help Emirati Sovereign AI win at home and abroad.",
+ "pp": {
+  "op": "Berth planning",
+  "objs": [
+   "vessel",
+   "crane",
+   "berth window",
+   "container"
+  ],
+  "approver": "terminal operations officer",
+  "placecap": "The United Arab Emirates",
+  "st": {
+   "pragma": [
+    "Agents on models made in the Emirates.",
+    "Governed by the institution's rules, approved by its officers, better after every run."
+   ],
+   "ontology": [
+    "The institution, written down once.",
+    "In meaning and rules every model reads, held in the Emirates."
+   ],
+   "engram": [
+    "The institution's judgment, kept in the Emirates.",
+    "Every decision becomes memory, and memory becomes weights the institution owns."
+   ],
+   "noesis": [
+    "A model you hold is a model you can read.",
+    "Open the weights held in the Emirates and see what the model judges with."
+   ]
+  }
+ },
+ "models": [
+  {
+   "slug": "k2-horizon-375b",
+   "name": "K2 Horizon 375B",
+   "maker": "Institute of Foundation Models, MBZUAI",
+   "origin": "United Arab Emirates",
+   "tier": "Frontier",
+   "released": "2026",
+   "what": "K2 Horizon is the frontier reasoning series from the Institute of Foundation Models at MBZUAI in Abu Dhabi, built for agentic tool use and long tasks. The 375B model is the largest of six open weight sizes.",
+   "size": "375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages.",
+   "licence": "Apache 2.0.",
+   "hardware": "The maker lists SGLang, vLLM, llama.cpp and Ollama for self hosting. Its sister model of the same size, Jais 3 375B, is listed at one node of eight NVIDIA H200 GPUs.",
+   "hw_short": "One node of eight data centre GPUs",
+   "src": "https://docs.ifm.ai/docs/model-catalog.md",
+   "src_label": "The maker's model catalogue",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/IFM/K2-Horizon-375B-A23B",
+     "The weights"
+    ]
+   ],
+   "local": "K2 Horizon 375B is a data centre model. The same family ships sizes down to 0.9 billion parameters, and Jais 3 7B runs beside it on one GPU."
+  },
+  {
+   "slug": "jais-3-375b",
+   "name": "Jais 3 375B",
+   "maker": "Institute of Foundation Models, MBZUAI",
+   "origin": "United Arab Emirates",
+   "tier": "Frontier",
+   "released": "15 October 2026",
+   "what": "Jais 3 is a family of open Arabic models from the Institute of Foundation Models at MBZUAI, trained to work as an agent in Arabic. Its maker says every model in its chain was trained by the institute. The 375B model is the largest of six sizes.",
+   "size": "375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English.",
+   "licence": "Apache 2.0, with the checkpoints and training recipes published.",
+   "hardware": "The maker lists one node of eight NVIDIA H200 GPUs for this size, at 758 GB of weights in BF16.",
+   "hw_short": "One node of eight NVIDIA H200 GPUs",
+   "src": "https://ifm.ai/blog/jais3/",
+   "src_label": "The maker's announcement",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/collections/IFM/jais-3",
+     "The weights"
+    ]
+   ],
+   "local": "Jais 3 375B is a data centre model. Jais 3 7B, from the same family, runs on one GPU on the same ontology."
+  },
+  {
+   "slug": "jais-3-7b",
+   "name": "Jais 3 7B",
+   "maker": "Institute of Foundation Models, MBZUAI",
+   "origin": "United Arab Emirates",
+   "tier": "Local",
+   "released": "15 October 2026",
+   "what": "Jais 3 7B is the size of the Jais 3 family meant for local and on premises deployment: an open Arabic model that runs on one GPU.",
+   "size": "7 billion parameters and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English.",
+   "licence": "Apache 2.0.",
+   "hardware": "The maker lists one GPU for this size, at 18 GB of weights in BF16.",
+   "hw_short": "One GPU",
+   "src": "https://ifm.ai/blog/jais3/",
+   "src_label": "The maker's announcement",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/collections/IFM/jais-3",
+     "The weights"
+    ]
+   ],
+   "local": "Jais 3 7B is the local track: one GPU, no cloud, no network path out."
+  }
+ ],
+ "fit": {
+  "pragma": {
+   "k2-horizon-375b": "K2 Horizon is built for tool use and long tasks, so Hyper Pragma gives it the work that runs across many steps and routes each action it drafts to a named approver.",
+   "jais-3-375b": "Jais 3 is trained to work as an agent in Arabic: it reads an Arabic contract, calls a tool and hands back the result. Hyper Pragma runs it wherever the records and the people work in Arabic.",
+   "jais-3-7b": "Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out."
+  },
+  "ontology": {
+   "k2-horizon-375b": "A context window of 512,000 tokens is only useful if the model knows what it is reading. Hyper Ontology hands K2 Horizon the objects, the links and the legal actions first.",
+   "jais-3-375b": "Hyper Ontology names every object in Arabic and in English, so Jais 3 reads the operation in the language of its own records.",
+   "jais-3-7b": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly."
+  },
+  "engram": {
+   "k2-horizon-375b": "Every plan K2 Horizon drafts and every correction an officer makes is kept. That record is the teaching material for the model you will own.",
+   "jais-3-375b": "Corrections arrive in the Arabic your people actually use. Hyper Engram keeps them exactly as they were written.",
+   "jais-3-7b": "The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU."
+  },
+  "noesis": {
+   "k2-horizon-375b": "K2 Horizon ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
+   "jais-3-375b": "Jais 3 is released with its checkpoints and training recipes, so Hyper Noesis starts from a model whose making is already on the record.",
+   "jais-3-7b": "Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand."
+  }
+ }
+}

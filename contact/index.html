@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Deployment | Talk to UAE Stack</title>
+<meta name="description" content="Ask UAE Stack for a deployment: one operation, one team, ninety days, on open weight models and hardware you hold in the Emirates.">
+<link rel="canonical" href="https://uaestack.com/contact/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UAE Stack">
+<meta property="og:title" content="Request a Deployment">
+<meta property="og:description" content="Ask UAE Stack for a deployment: one operation, one team, ninety days, on open weight models and hardware you hold in the Emirates.">
+<meta property="og:url" content="https://uaestack.com/contact/">
+<meta property="og:image" content="https://uaestack.com/brand/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UAE Stack", "item": "https://uaestack.com/"}, {"@type": "ListItem", "position": 2, "name": "Request a Deployment", "item": "https://uaestack.com/contact/"}]}</script>
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="sub">
+<header class="nav" id="nav">
+  <a class="logo" href="/" aria-label="UAE Stack"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12.5 12 17l9-4.5" fill="none" stroke="#D9B45B" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#C8102E"/></svg><span>UAE <b>Stack</b></span><small>(a project of CodeNinja)</small></a>
+  <nav class="links" id="links">
+    <a href="/uae-sovereign-ai/">Sovereignty</a>
+    <a href="/deploy/">Deploy</a>
+    <a href="/hyper-ontology/">Hyper Ontology</a>
+    <a href="/hyper-pragma/">Hyper Pragma</a>
+    <a href="/hyper-engram/">Hyper Engram</a>
+    <a href="/hyper-noesis/">Hyper Noesis</a>
+    <a href="/about/">About</a>
+    <a class="m-only" href="/contact/">Talk to us</a>
+  </nav>
+  <a class="btn white" href="/contact/">Talk to us</a>
+  <button class="burger" type="button" aria-label="Menu" aria-controls="links"><i></i><i></i></button>
+</header>
+<main id="top">
+<section class="film short pagehero">
+  <div class="plate" aria-hidden="true"></div>
+  <div class="inner">
+    <p class="mono">Talk to us</p>
+    <h1>Bring one operation and one team.</h1>
+    <p class="filmlead">Tell us which operation you would start with. A person at UAE Stack reads every request.</p>
+    
+  </div>
+</section>
+
+<section class="sec ">
+  <div class="lab mono"><b>§01</b> Request a deployment <i></i></div>
+  <div class="body" data-glide>
+    <h2 class="h">One operation. <em>Ninety days.</em></h2>
+    <p class="lead">We reply by email and arrange a first session with your team.</p>
+    <form class="trial" id="trial-form" novalidate>
+<label>Name<input name="fullname" required autocomplete="name"></label>
+<label>Work email<input name="email" type="email" required autocomplete="email"></label>
+<label>Organization<input name="org" required autocomplete="organization"></label>
+<label>Your role<input name="role" autocomplete="organization-title"></label>
+<label class="full">Which operation would you like to start with?<textarea name="message" required rows="5"></textarea></label>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="status" role="status" aria-live="polite"></p>
+<button class="btn dark" type="submit" data-label="Send request">Send request</button>
+<p class="note">A person reads every request and replies by email. We use this form only to reply to you.</p>
+</form>
+<script>
+(function(){var f=document.getElementById('trial-form');if(!f)return;var t0=Date.now(),s=f.querySelector('.status'),b=f.querySelector('button');
+try{var st=new URLSearchParams(location.search).get('start');if(st&&!f.message.value)f.message.value='I would like to start with: '+st.slice(0,200)}catch(x){}
+var from='';try{var r=document.referrer?new URL(document.referrer):null;if(r&&r.hostname.indexOf('uaestack.com')>-1)from=r.pathname}catch(x){}
+f.addEventListener('submit',function(e){e.preventDefault();
+var d={name:f.fullname.value,email:f.email.value,company:f.org.value,role:f.role.value,message:'[UAE Stack] '+f.message.value+(from?' (from page '+from+')':''),website:f.website.value,elapsed:Date.now()-t0,page:location.origin+location.pathname+(from?' from '+from:'')};
+b.disabled=true;b.textContent='Sending';s.textContent='';
+fetch('https://lcll5vyvjrrxp36bihshi3bqoy0sccmd.lambda-url.us-east-1.on.aws/',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(j){
+if(j.ok){try{if(window.gtag)gtag('event','generate_lead',{form_id:'trial-form',page_path:from||location.pathname})}catch(x){}
+var w=document.createElement('div');w.className='sent';var h=document.createElement('h3');h.textContent='Thank you. Your request is with the UAE Stack team.';var p=document.createElement('p');p.textContent='We will reply by email to '+d.email+'.';w.appendChild(h);w.appendChild(p);f.replaceWith(w);return}
+s.textContent=j.error||'Something went wrong. Please try again.';b.disabled=false;b.textContent=b.dataset.label})
+.catch(function(){s.textContent='We could not send your request. Please try again in a moment.';b.disabled=false;b.textContent=b.dataset.label})});})();
+</script>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="brand">
+      <a class="logo" href="/"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 17.5 12 22l9-4.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12.5 12 17l9-4.5" fill="none" stroke="#D9B45B" stroke-width="1.5"/><path d="M12 2 3 6.5 12 11l9-4.5z" fill="#C8102E"/></svg><span>UAE <b>Stack</b></span></a>
+      <p>Sovereign AI for the Emirates. Open weight models, deployed inside your walls.</p>
+    </div>
+    <div><p class="mono">Platforms</p><a href="/hyper-ontology/">Hyper Ontology</a><a href="/hyper-pragma/">Hyper Pragma</a><a href="/hyper-engram/">Hyper Engram</a><a href="/hyper-noesis/">Hyper Noesis</a></div>
+    <div><p class="mono">Deploy</p><a href="/deploy/">Every model we deploy</a><a href="/deploy/k2-horizon-375b/">K2 Horizon 375B</a><a href="/deploy/jais-3-375b/">Jais 3 375B</a><a href="/deploy/jais-3-7b/">Jais 3 7B</a><a href="/deploy/releases/">Release record</a></div>
+    <div><p class="mono">The Stack</p><a href="/uae-sovereign-ai/">UAE Sovereign AI</a></div>
+    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/contact/">Contact</a></div>
+  </div>
+  <p class="mono legal">© 2026 UAE Stack</p>
+</footer>
+<script src="/site.js"></script>
+</body>
+</html>

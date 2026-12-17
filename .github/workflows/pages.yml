@@ -1,0 +1,33 @@
+# Publishes the built site to GitHub Pages without the build sources (src/, build.py).
+# Revert: gh api -X PUT repos/muhammadumar89/uaestack/pages -f build_type=legacy  (Pages then serves the repo root again).
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect the built files only
+        run: |
+          mkdir _site
+          rsync -a --exclude .git --exclude .github --exclude .gitignore --exclude .claude --exclude __pycache__ --exclude _site --exclude src --exclude build.py ./ _site/
+          test -f _site/index.html && test -f _site/CNAME && test -f _site/.nojekyll && test ! -e _site/src
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          include-hidden-files: true
+      - id: deploy
+        uses: actions/deploy-pages@v4

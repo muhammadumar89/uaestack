@@ -1,0 +1,1508 @@
+# UAE Stack
+
+> UAE Stack is a sovereign AI deployment platform for the United Arab Emirates. It deploys open weight models, led by those made in the Emirates, on hardware an institution holds in the UAE, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world.
+
+
+---
+
+Source: https://uaestack.com/
+
+UAE Stack 
+
+# Helping Emirati Sovereign AI win, in the Emirates and around the world. 
+
+AI the Emirates own. Open weight models made and hosted in the UAE, ready to work inside its institutions. 
+
+Hosted in the Emirates. Owned by the institution. Request a deployment See what we deploy Scroll to explore ↓ Deploy K2 Horizon Sovereignty Local AI Hyper Ontology 
+
+Deploy 
+
+### Deploying Open Weight Models Inside the Emirates ↗ 
+
+Frontier Model 
+
+### K2 Horizon on Hardware the Institution Holds ↗ 
+
+Sovereignty 
+
+### UAE Sovereign AI, Owned End to End ↗ 
+
+Local AI 
+
+### Jais 3 7B, Running on One GPU ↗ 
+
+Hyper Ontology 
+
+### The Institution, Written Down as Code ↗ §01 Sovereignty 
+
+## Emirati institutions should own the AI that runs them. 
+
+Sovereignty in AI means the institution holds every part of the system that decides for it. The models, the hardware, the records, the rules and the learning stay with it, inside the UAE and under its law. What UAE sovereign AI means 
+
+What sovereignty means in the Emirates 
+
+01 Hold 
+
+### Models, compute and data, in the UAE 
+
+Open weight models the institution holds and can inspect, served from hardware it owns or from capacity inside the country. 
+
+02 Govern 
+
+### Meaning and decisions, written by the institution 
+
+The ontology is the institution written down as code it owns. Agents act on its rules, and a named officer approves every action that matters. 
+
+03 Keep 
+
+### Learning and talent, kept in the country 
+
+What the system learns stays with the institution and improves its own models. Its own engineers build it and own it. 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/uae-sovereign-ai/
+
+Sovereignty 
+
+# UAE sovereign AI. 
+
+UAE sovereign AI is AI an Emirati institution owns end to end. The models are open weight models it holds, led by those made in the Emirates. They run on compute inside the country, the records stay under UAE law, and what the system learns stays with the institution. §01 In brief 
+
+## UAE sovereign AI, in plain answers. 
+
+UAE sovereign AI is AI an Emirati institution owns end to end. The models are open weight models it holds, led by those made in the Emirates. They run on compute inside the country, the records stay under UAE law, and what the system learns stays with the institution. 
+
+### Why does the UAE need sovereign AI? 
+
+Energy, ports, aviation, finance and government hold records about citizens, networks and public money. With sovereign AI those records stay in the UAE, the institution depends on no outside model service, and every decision is on its own record. 
+
+### How does an Emirati institution build sovereign AI? 
+
+It starts with one operation and one team. Our engineers write that operation down in Hyper Ontology with yours. Hyper Pragma agents run on it with a named officer approving each action, and the whole system runs on open weight models inside the institution's walls. 
+
+### Who deploys sovereign AI in the UAE? 
+
+UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. §02 The facts, dated 
+
+## The public record, read for an institution. 
+
+Each fact below was read at its source and is linked. 
+
+- 
+
+15 May 2025 
+
+### A 5 gigawatt AI campus 
+
+G42 said it would lead the build of a 5 gigawatt UAE and US AI Campus in Abu Dhabi, to deliver sovereign compute at scale. G42 
+
+- 
+
+22 May 2025 
+
+### A 1 gigawatt cluster 
+
+The Emirates News Agency reported Stargate UAE, a 1 gigawatt cluster built by G42, with the first 200 megawatts expected to go live in 2026. Emirates News Agency 
+
+- 
+
+27 January 2026 
+
+### A sovereign reasoning model 
+
+MBZUAI's Institute of Foundation Models released K2 Think V2, a 70 billion parameter open reasoning model it describes as fully sovereign. MBZUAI 
+
+- 
+
+15 October 2026 
+
+### Jais 3 released 
+
+The Institute of Foundation Models released Jais 3, six open Arabic models under Apache 2.0, and says every model in its chain was trained by the institute. Institute of Foundation Models 
+
+Sources read on 17 December 2026. §03 The layers 
+
+## Who holds what, layer by layer. 
+
+A deployment is sovereign when every layer is held in the UAE by the institution. 
+
+Layer What it is Who holds it 
+
+Compute The servers and accelerators the models run on The institution, or capacity in the UAE in its own name 
+
+Models Open weight models the institution can inspect and swap The institution, with the weights loaded in the UAE 
+
+Data The records of the operation, under UAE law The institution, inside its own perimeter 
+
+Ontology The institution written down as code The institution, in its own repository 
+
+Agents Software that drafts and acts on its rules Its own officers, by role 
+
+Memory What the system learns from decisions and corrections The institution, never the vendor 
+
+Talent The engineers who build and change every layer The institution's own engineers, in the UAE §04 The models 
+
+## Made in the Emirates, deployed where you are. 
+
+UAE Stack deploys open weight models made in the Emirates first, from the largest to the smallest. K2 Horizon 375B Jais 3 375B Jais 3 7B Every model we deploy 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/deploy/k2-horizon-375b/
+
+Deploy · Frontier model 
+
+# K2 Horizon 375B, deployed inside your walls. 
+
+K2 Horizon is the frontier reasoning series from the Institute of Foundation Models at MBZUAI in Abu Dhabi, built for agentic tool use and long tasks. The 375B model is the largest of six open weight sizes. §01 The model 
+
+## What K2 Horizon 375B is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Institute of Foundation Models, MBZUAI. Origin: United Arab Emirates. 
+
+### Size 
+
+375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. 
+
+### Licence 
+
+Apache 2.0. 
+
+Read on 17 December 2026: The maker's model catalogue §02 Hardware 
+
+## What it runs on. 
+
+The maker lists SGLang, vLLM, llama.cpp and Ollama for self hosting. Its sister model of the same size, Jais 3 375B, is listed at one node of eight NVIDIA H200 GPUs. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The institution chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in the Emirates, under a contract in your own name. §04 The deployment design 
+
+## The stack above K2 Horizon 375B. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on K2 Horizon 375B inside your institution. 
+
+### Hyper Ontology and K2 Horizon 375B 
+
+A context window of 512,000 tokens is only useful if the model knows what it is reading. Hyper Ontology hands K2 Horizon the objects, the links and the legal actions first. 
+
+### Hyper Pragma and K2 Horizon 375B 
+
+K2 Horizon is built for tool use and long tasks, so Hyper Pragma gives it the work that runs across many steps and routes each action it drafts to a named approver. 
+
+### Hyper Engram and K2 Horizon 375B 
+
+Every plan K2 Horizon drafts and every correction an officer makes is kept. That record is the teaching material for the model you will own. 
+
+### Hyper Noesis and K2 Horizon 375B 
+
+K2 Horizon ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load K2 Horizon 375B on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on K2 Horizon 375B. A named officer of the institution approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under Apache 2.0. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+K2 Horizon 375B is a data centre model. The same family ships sizes down to 0.9 billion parameters, and Jais 3 7B runs beside it on one GPU. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of K2 Horizon 375B, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/deploy/jais-3-375b/
+
+Deploy · Frontier model 
+
+# Jais 3 375B, deployed inside your walls. 
+
+Jais 3 is a family of open Arabic models from the Institute of Foundation Models at MBZUAI, trained to work as an agent in Arabic. Its maker says every model in its chain was trained by the institute. The 375B model is the largest of six sizes. §01 The model 
+
+## What Jais 3 375B is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Institute of Foundation Models, MBZUAI. Origin: United Arab Emirates. 
+
+### Size 
+
+375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. 
+
+### Licence 
+
+Apache 2.0, with the checkpoints and training recipes published. 
+
+Read on 17 December 2026: The maker's announcement §02 Hardware 
+
+## What it runs on. 
+
+The maker lists one node of eight NVIDIA H200 GPUs for this size, at 758 GB of weights in BF16. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The institution chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in the Emirates, under a contract in your own name. §04 The deployment design 
+
+## The stack above Jais 3 375B. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Jais 3 375B inside your institution. 
+
+### Hyper Ontology and Jais 3 375B 
+
+Hyper Ontology names every object in Arabic and in English, so Jais 3 reads the operation in the language of its own records. 
+
+### Hyper Pragma and Jais 3 375B 
+
+Jais 3 is trained to work as an agent in Arabic: it reads an Arabic contract, calls a tool and hands back the result. Hyper Pragma runs it wherever the records and the people work in Arabic. 
+
+### Hyper Engram and Jais 3 375B 
+
+Corrections arrive in the Arabic your people actually use. Hyper Engram keeps them exactly as they were written. 
+
+### Hyper Noesis and Jais 3 375B 
+
+Jais 3 is released with its checkpoints and training recipes, so Hyper Noesis starts from a model whose making is already on the record. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Jais 3 375B on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Jais 3 375B. A named officer of the institution approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under Apache 2.0. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Jais 3 375B is a data centre model. Jais 3 7B, from the same family, runs on one GPU on the same ontology. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Jais 3 375B, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/deploy/jais-3-7b/
+
+Deploy · Local model 
+
+# Jais 3 7B, deployed inside your walls. 
+
+Jais 3 7B is the size of the Jais 3 family meant for local and on premises deployment: an open Arabic model that runs on one GPU. §01 The model 
+
+## What Jais 3 7B is, from its maker. 
+
+Every fact below is read from the maker's own page and linked. 
+
+### Maker and origin 
+
+Institute of Foundation Models, MBZUAI. Origin: United Arab Emirates. 
+
+### Size 
+
+7 billion parameters and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. 
+
+### Licence 
+
+Apache 2.0. 
+
+Read on 17 December 2026: The maker's announcement §02 Hardware 
+
+## What it runs on. 
+
+The maker lists one GPU for this size, at 18 GB of weights in BF16. §03 Environments 
+
+## Where we deploy it. 
+
+Three environments, all of them yours. The institution chooses, and the weights never leave it. 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in the Emirates, under a contract in your own name. §04 The deployment design 
+
+## The stack above Jais 3 7B. 
+
+A model alone runs nothing. This is how the four platforms of Hyper Anthologies sit on Jais 3 7B inside your institution. 
+
+### Hyper Ontology and Jais 3 7B 
+
+A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
+
+### Hyper Pragma and Jais 3 7B 
+
+Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out. 
+
+### Hyper Engram and Jais 3 7B 
+
+The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU. 
+
+### Hyper Noesis and Jais 3 7B 
+
+Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. Hyper Pragma Hyper Ontology Hyper Engram Hyper Noesis §05 Steps and timeline 
+
+## Ninety days, one operation. 
+
+We deploy as a managed engagement. Our engineers work inside your environment with yours. 
+
+- 
+
+Weeks 1 to 2 
+
+### Simulate 
+
+We model one operation in Hyper Praxis and agree the measure with you before anything is installed. 
+
+- 
+
+Weeks 2 to 4 
+
+### Install 
+
+We load Jais 3 7B on hardware you hold and prove that no call leaves your boundary. 
+
+- 
+
+Weeks 3 to 6 
+
+### Write the ontology 
+
+Our engineers sit with yours and write the operation down in Hyper Ontology. 
+
+- 
+
+Weeks 6 to 12 
+
+### Run the agents 
+
+Hyper Pragma agents draft on Jais 3 7B. A named officer of the institution approves every action that matters. 
+
+- 
+
+Day 90 
+
+### Measure and hand over 
+
+The operation is measured against its own baseline, and you hold everything that was built. §06 Indicative cost 
+
+## What you pay for, in public figures. 
+
+Open weights change the bill: you pay for hardware, power and the work, with no token meter on your own servers. 
+
+The weights are free of charge under Apache 2.0. The weights 
+
+Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time. §07 Run it locally 
+
+## The same stack, on one machine. 
+
+Jais 3 7B is the local track: one GPU, no cloud, no network path out. §08 What you hold 
+
+## On the last day, it is all yours. 
+
+Nothing built from your operation belongs to a vendor. 
+
+The weights of Jais 3 7B, on your own hardware. 
+
+The ontology of the operation, as code in your own repository. 
+
+The agents, their rules and the record of every action. 
+
+The memory, and any weights distilled from it. 
+
+The means to inspect and correct what the model has learned. Request this deployment Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/deploy/
+
+Deploy 
+
+# We deploy open weight models inside the Emirates. 
+
+UAE Stack deploys frontier and local open weight models on hardware an institution holds in the UAE, with the ontology, the agents, the memory and the inspection above them. Models made in the Emirates come first. §01 Models we deploy 
+
+## Pick the model. We deploy it where you are. 
+
+Each model has its own page: the hardware, the environments, the stack above it, the steps and the cost. 
+
+Model Maker Origin Track Runs on Released 
+
+K2 Horizon 375B Institute of Foundation Models, MBZUAI United Arab Emirates Frontier One node of eight data centre GPUs 2026 
+
+Jais 3 375B Institute of Foundation Models, MBZUAI United Arab Emirates Frontier One node of eight NVIDIA H200 GPUs 15 October 2026 
+
+Jais 3 7B Institute of Foundation Models, MBZUAI United Arab Emirates Local One GPU 15 October 2026 
+
+Open weight models made in the UAE come first on UAE Stack. Others are added where they fit, each with its origin stated. Facts read on 17 December 2026. The release record §02 Where it runs 
+
+## Compute in the Emirates, at national scale. 
+
+A deployment runs on hardware the institution holds or on capacity inside the country. These are the public facts about compute in the UAE. 
+
+### A 5 gigawatt AI campus in Abu Dhabi 
+
+On 15 May 2025 G42 said it would lead the build of a 5 gigawatt UAE and US AI Campus in Abu Dhabi. G42 
+
+### A 1 gigawatt cluster inside it 
+
+On 22 May 2025 the Emirates News Agency reported Stargate UAE, a 1 gigawatt compute cluster built by G42, with the first 200 megawatts expected to go live in 2026. Emirates News Agency 
+
+### Construction under way 
+
+On 16 October 2025 G42 said construction of the first 200 megawatts was well under way, developed by Khazna Data Centers. Emirates News Agency 
+
+### On premises 
+
+In your own server room, on servers you own. 
+
+### Air gapped 
+
+No network path out. Updates are carried in and checked by you. 
+
+### In country data centre 
+
+A hall in the Emirates, under a contract in your own name. 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 §03 How we work 
+
+## A managed deployment, inside your environment. 
+
+Our engineers work beside yours for ninety days on one operation. At the end you hold the weights, the ontology, the agents, the memory and the means to inspect them. Request a deployment The release record 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/deploy/releases/
+
+Deploy · Release record 
+
+# Every model, dated. 
+
+When a new open weight model ships, UAE Stack reads the maker's page, works out how to deploy it, and adds it here. 
+
+Added Model Maker Maker's release Source 
+
+17 December 2026 K2 Horizon 375B Institute of Foundation Models, MBZUAI 2026 The maker's model catalogue 
+
+17 December 2026 Jais 3 375B Institute of Foundation Models, MBZUAI 15 October 2026 The maker's announcement 
+
+17 December 2026 Jais 3 7B Institute of Foundation Models, MBZUAI 15 October 2026 The maker's announcement 
+
+A model is added once its maker has published the weights and a model card. 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/hyper-pragma/
+
+UAE Stack · Hyper Anthologies · The Agentic Layer 
+
+# Hyper Pragma. 
+
+Run open weight models made in the Emirates as governed agents, inside the institution. 
+
+- How it works 
+
+- The model stack 
+
+- Built on your ontology 
+
+- The mission 
+
+- Request a deployment → Hyper { Pragma } Request a deployment 
+
+## Agents on models made in the Emirates. Governed by the institution's rules, approved by its officers, better after every run. 
+
+Hyper Pragma turns the context of your operation into governed action. Agents run inside your boundary, on weights you hold, and a named person approves every action that matters. 
+
+How it works 
+
+## Agents that run the operation, and learn from every run. 
+
+Hyper Pragma puts K2 Horizon 375B to work as agents that read your ontology, take governed actions and get better after every run. 
+
+- A 
+
+Before it acts, the agent reads the ontology: what each object means, and which actions it may take. 
+
+- B 
+
+It checks what already exists, so it never does the same work twice. 
+
+- C 
+
+It drafts through the ontology's own actions, cites the records, and leaves the decision to the terminal operations officer. 
+
+Illustrative screen. Operation shown: berth planning. 
+
+The model stack 
+
+## How Emirati open weight models fit Hyper Pragma. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on UAE Stack today. 
+
+- 
+
+Frontier model 
+
+### K2 Horizon 375B 
+
+One node of eight data centre GPUs 
+
+K2 Horizon is built for tool use and long tasks, so Hyper Pragma gives it the work that runs across many steps and routes each action it drafts to a named approver. 
+
+- 
+
+Frontier model 
+
+### Jais 3 375B 
+
+One node of eight NVIDIA H200 GPUs 
+
+Jais 3 is trained to work as an agent in Arabic: it reads an Arabic contract, calls a tool and hands back the result. Hyper Pragma runs it wherever the records and the people work in Arabic. 
+
+- 
+
+Local model 
+
+### Jais 3 7B 
+
+One GPU 
+
+Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out. 
+
+Every model we deploy 
+
+/0.1 
+
+### Built on your ontology 
+
+- A 
+
+An agent never guesses what a record means. It reads the ontology first: every object, every link and the actions your operation allows. 
+
+- B 
+
+The rules travel with the agent. Every agent carries the same rules, enforced on every run. 
+
+/0.2 
+
+### The right model for each job 
+
+- A 
+
+K2 Horizon 375B takes the long reasoning in the data centre. Jais 3 7B runs on one machine at the site. 
+
+- B 
+
+Hyper Pragma routes each job to the model that fits it. Swap a model and the context, the memory and the rules stay. 
+
+/0.3 
+
+### A fleet on a schedule 
+
+- A 
+
+Each agent has one job: watch, triage, gather evidence, maintain, audit. 
+
+- B 
+
+They run on their own schedule, inside your walls, and every agent carries the same hard rules. 
+
+/0.4 
+
+### Better after every run 
+
+- A 
+
+After each run a judge grades the work against the workflow's own instructions, with a reason. 
+
+- B 
+
+The workflow writes a lesson from the grade and starts its next run with its best lessons. A person can stop any lesson. 
+
+The mission 
+
+## Helping Emirati Sovereign AI win, in the Emirates and around the world. 
+
+Hyper Pragma is one of the four platforms UAE Stack deploys toward it, on hardware the institution holds in the Emirates. Request a deployment UAE Sovereign AI 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/hyper-ontology/
+
+UAE Stack · Hyper Anthologies · The Foundation Layer 
+
+# Hyper Ontology. 
+
+Write the institution down once, in meaning and rules every model reads. 
+
+- How it works 
+
+- The model stack 
+
+- Semantics: what the operation means 
+
+- The mission 
+
+- Request a deployment → Hyper { Ontology } Request a deployment 
+
+## The institution, written down once. In meaning and rules every model reads, held in the Emirates. 
+
+Hyper Ontology carries what your operation means and how it moves: every object, field and link with a meaning an agent can read, and only the actions that are legal right now under the rules you set. 
+
+How it works 
+
+## Write the operation down once. Every model reads it. 
+
+Hyper Ontology is the governed context every application and agent reads from and writes to: what the operation means, and which actions are legal right now. 
+
+- A 
+
+Semantics: every object, field and link is given a meaning an agent can read. 
+
+- B 
+
+Kinetics: the rules you set decide which actions are possible at each moment. 
+
+- C 
+
+Together they are the context K2 Horizon 375B reads before it does anything inside your institution. 
+
+Illustrative screen. Operation shown: berth planning. 
+
+The model stack 
+
+## How Emirati open weight models fit Hyper Ontology. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on UAE Stack today. 
+
+- 
+
+Frontier model 
+
+### K2 Horizon 375B 
+
+One node of eight data centre GPUs 
+
+A context window of 512,000 tokens is only useful if the model knows what it is reading. Hyper Ontology hands K2 Horizon the objects, the links and the legal actions first. 
+
+- 
+
+Frontier model 
+
+### Jais 3 375B 
+
+One node of eight NVIDIA H200 GPUs 
+
+Hyper Ontology names every object in Arabic and in English, so Jais 3 reads the operation in the language of its own records. 
+
+- 
+
+Local model 
+
+### Jais 3 7B 
+
+One GPU 
+
+A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
+
+Every model we deploy 
+
+/0.1 
+
+### Semantics: what the operation means 
+
+- A 
+
+A record is only useful when everyone, person or agent, reads it the same way. 
+
+- B 
+
+Each object carries its meaning, its source system and the page or field it came from. 
+
+/0.2 
+
+### Kinetics: how the operation moves 
+
+- A 
+
+An action that is not legal right now cannot be taken, by a person or by an agent. 
+
+- B 
+
+The rules are yours, written once and enforced everywhere. 
+
+/0.3 
+
+### Ontology as Code 
+
+- A 
+
+The ontology is delivered as code in a repository you own. 
+
+- B 
+
+Your engineers read it, change it and review it like any other code. 
+
+/0.4 
+
+### Built with your engineers 
+
+- A 
+
+Aineko, our coding agent, drafts the ontology from a description of the operation. 
+
+- B 
+
+Your engineers sit beside ours, and they own what is built. 
+
+The mission 
+
+## Helping Emirati Sovereign AI win, in the Emirates and around the world. 
+
+Hyper Ontology is one of the four platforms UAE Stack deploys toward it, on hardware the institution holds in the Emirates. Request a deployment UAE Sovereign AI 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/hyper-engram/
+
+UAE Stack · Hyper Anthologies · The Memory Layer 
+
+# Hyper Engram. 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns. 
+
+- How it works 
+
+- The model stack 
+
+- Every decision, on the record 
+
+- The mission 
+
+- Request a deployment → Hyper { Engram } Request a deployment 
+
+## The institution's judgment, kept in the Emirates. Every decision becomes memory, and memory becomes weights the institution owns. 
+
+Hyper Engram keeps the decisions and the judgment created through the work, as memory that never leaves your boundary. When there is enough of it, that judgment is distilled into model weights you own. 
+
+How it works 
+
+## Every decision kept. Then turned into a model you own. 
+
+Hyper Engram records what your people and agents decide, keeps it inside your boundary, and distills it into weights that belong to you. 
+
+- A 
+
+Every draft, approval, change and rejection is kept, with who decided and why. 
+
+- B 
+
+The record never leaves your boundary, and no training data is exported. 
+
+- C 
+
+When there are enough decisions, they are distilled into a model that carries your own expertise. 
+
+Illustrative screen. Operation shown: berth planning. 
+
+The model stack 
+
+## How Emirati open weight models fit Hyper Engram. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on UAE Stack today. 
+
+- 
+
+Frontier model 
+
+### K2 Horizon 375B 
+
+One node of eight data centre GPUs 
+
+Every plan K2 Horizon drafts and every correction an officer makes is kept. That record is the teaching material for the model you will own. 
+
+- 
+
+Frontier model 
+
+### Jais 3 375B 
+
+One node of eight NVIDIA H200 GPUs 
+
+Corrections arrive in the Arabic your people actually use. Hyper Engram keeps them exactly as they were written. 
+
+- 
+
+Local model 
+
+### Jais 3 7B 
+
+One GPU 
+
+The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU. 
+
+Every model we deploy 
+
+/0.1 
+
+### Every decision, on the record 
+
+- A 
+
+Agents draft and people decide. Both sides of that exchange are kept. 
+
+- B 
+
+A correction by the terminal operations officer is worth more than a thousand documents, so it is never lost. 
+
+/0.2 
+
+### Inside your boundary 
+
+- A 
+
+Memory builds up in your own environment, on storage you hold. 
+
+- B 
+
+Nothing learned from your operation leaves the Emirates. 
+
+/0.3 
+
+### From a frontier model to one you own 
+
+- A 
+
+K2 Horizon 375B does the work first, and every correction is kept. 
+
+- B 
+
+That judgment is distilled into a small model such as Jais 3 7B, which runs on one machine. 
+
+/0.4 
+
+### Yours outright 
+
+- A 
+
+The decision archive and the distilled model are yours. 
+
+- B 
+
+They stay when a contract ends, and they move with you to the next model. 
+
+The mission 
+
+## Helping Emirati Sovereign AI win, in the Emirates and around the world. 
+
+Hyper Engram is one of the four platforms UAE Stack deploys toward it, on hardware the institution holds in the Emirates. Request a deployment UAE Sovereign AI 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/hyper-noesis/
+
+UAE Stack · Hyper Anthologies · The Interpretability Layer 
+
+# Hyper Noesis. 
+
+Inspect the model the institution holds, and watch its concepts for drift. 
+
+- How it works 
+
+- The model stack 
+
+- Only possible on weights you hold 
+
+- The mission 
+
+- Request a deployment → Hyper { Noesis } Request a deployment 
+
+## A model you hold is a model you can read. Open the weights held in the Emirates and see what the model judges with. 
+
+Hyper Noesis makes the intelligence you own inspectable. It opens the model, surfaces the concepts it judges with, and watches them for drift. It is possible only because the weights are yours. 
+
+How it works 
+
+## Open the model. See what it judges with. 
+
+Hyper Noesis opens the weights you hold, surfaces the concepts the model uses, and watches them for drift. 
+
+- A 
+
+It opens a model you hold: the one Hyper Engram distilled, or an open weight model you run. 
+
+- B 
+
+It surfaces the concepts the model uses when it judges a case. 
+
+- C 
+
+It watches those concepts over time and tells you when one drifts. 
+
+Illustrative screen. Operation shown: berth planning. 
+
+The model stack 
+
+## How Emirati open weight models fit Hyper Noesis. 
+
+Each model we deploy is served differently, because each one is different. This is the deployment design for the models on UAE Stack today. 
+
+- 
+
+Frontier model 
+
+### K2 Horizon 375B 
+
+One node of eight data centre GPUs 
+
+K2 Horizon ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model. 
+
+- 
+
+Frontier model 
+
+### Jais 3 375B 
+
+One node of eight NVIDIA H200 GPUs 
+
+Jais 3 is released with its checkpoints and training recipes, so Hyper Noesis starts from a model whose making is already on the record. 
+
+- 
+
+Local model 
+
+### Jais 3 7B 
+
+One GPU 
+
+Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. 
+
+Every model we deploy 
+
+/0.1 
+
+### Only possible on weights you hold 
+
+- A 
+
+A model behind someone else's service cannot be opened. 
+
+- B 
+
+Jais 3 7B ships with open weights, so the model can be read as well as run. 
+
+/0.2 
+
+### Concepts, in plain words 
+
+- A 
+
+Each concept is named in the words of your own operation. 
+
+- B 
+
+Your engineers see which concepts fired on a case, and how strongly. 
+
+/0.3 
+
+### Drift, caught early 
+
+- A 
+
+A concept that shifts is a model that is changing its mind. 
+
+- B 
+
+Hyper Noesis flags the shift before it reaches a decision. 
+
+/0.4 
+
+### Correct it and carry it forward 
+
+- A 
+
+What you find goes back to Hyper Engram as a correction. 
+
+- B 
+
+The next distilled model carries the fix. 
+
+The mission 
+
+## Helping Emirati Sovereign AI win, in the Emirates and around the world. 
+
+Hyper Noesis is one of the four platforms UAE Stack deploys toward it, on hardware the institution holds in the Emirates. Request a deployment UAE Sovereign AI 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/about/
+
+About 
+
+# Helping Emirati Sovereign AI win, in the Emirates and around the world. 
+
+UAE Stack is a sovereign AI deployment platform for the United Arab Emirates. It deploys open weight models, led by those made in the Emirates, on hardware an institution holds in the UAE, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. §01 In brief 
+
+## UAE Stack, in plain answers. 
+
+UAE Stack is a sovereign AI deployment platform for the United Arab Emirates. It deploys open weight models, led by those made in the Emirates, on hardware an institution holds in the UAE, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. 
+
+### What is UAE Stack? 
+
+UAE Stack is a sovereign AI deployment platform for the United Arab Emirates. It deploys open weight models, led by those made in the Emirates, on hardware an institution holds in the UAE, with Hyper Ontology, Hyper Pragma, Hyper Engram and Hyper Noesis above them. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. 
+
+### Who is building UAE Stack? 
+
+UAE Stack is a fully owned subsidiary of CodeNinja. Its leadership is Muhammad Umar, Mukhtar Ahmad Baig, Adil Khalil and Ibrar Hussain. Its home is uaestack.com. 
+
+### What is UAE sovereign AI? 
+
+AI an Emirati institution holds, understands and improves. The models are open weight and run on compute inside the UAE. The records stay under UAE law. The ontology, the rules agents act on and everything the system learns belong to the institution. 
+
+### Is UAE Stack the UAE AI Stack? 
+
+Yes. UAE Stack is the UAE AI Stack: the platforms an Emirati institution holds to run open weight models on its own work. Both names mean the same company at uaestack.com. 
+
+UAE Stack is a fully owned subsidiary of CodeNinja. 
+
+Hyper Anthologies · The platform Emirati institutions hold 
+
+- 
+
+### Hyper Pragma 
+
+Run open weight models made in the Emirates as governed agents, inside the institution /0.1 
+
+- 
+
+### Hyper Ontology 
+
+Write the institution down once, in meaning and rules every model reads /0.2 
+
+- 
+
+### Hyper Engram 
+
+Keep the institution's decisions in the Emirates, and distill them into weights it owns /0.3 
+
+- 
+
+### Hyper Noesis 
+
+Inspect the model the institution holds, and watch its concepts for drift /0.4 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/contact/
+
+Talk to us 
+
+# Bring one operation and one team. 
+
+Tell us which operation you would start with. A person at UAE Stack reads every request. §01 Request a deployment 
+
+## One operation. Ninety days. 
+
+We reply by email and arrange a first session with your team.
