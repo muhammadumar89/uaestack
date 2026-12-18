@@ -718,3 +718,8 @@ section.film.pagehero .filmlead,section.film.end .filmlead{opacity:1}
 .lead,.faq,.steps,.reg,.cta{opacity:1}
 .foot-note{margin-top:26px;font-size:12px;color:#666874}
 ol.steps{list-style:none;padding-left:0}ol.steps li{margin-bottom:14px}
+
+/* 18 Dec 2026: inner page heroes carry a country picture under the national tint (Deploy, model pages, release record, blog) */
+.pagehero.pic .plate{background:linear-gradient(180deg,rgba(7,9,12,.55) 0%,rgba(7,9,12,.72) 60%,rgba(7,9,12,.92) 100%),var(--pic) center/cover no-repeat}
+.pagehero.pic .plate:before{opacity:.35}
+.pagehero.pic .plate:after{content:"";position:absolute;inset:0;background:radial-gradient(900px 520px at 72% 18%,var(--tint,transparent),transparent 70%);mix-blend-mode:soft-light}

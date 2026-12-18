@@ -76,6 +76,16 @@ One GPU
 
 The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU. 
 
+- 
+
+Local model 
+
+### Falcon OCR 
+
+One GPU, at the site 
+
+Every correction an officer makes to a read page is kept by Hyper Engram, so the documents of your own institution are read better each month. 
+
 Every model we deploy 
 
 /0.1 

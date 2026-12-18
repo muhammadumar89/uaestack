@@ -41,7 +41,7 @@ HEAD = """<!doctype html>
 </head>
 """
 NAV = [(S["sov"]["path"], "Sovereignty"), ("/deploy/", "Deploy"), ("/hyper-ontology/", "Hyper Ontology"), ("/hyper-pragma/", "Hyper Pragma"),
-       ("/hyper-engram/", "Hyper Engram"), ("/hyper-noesis/", "Hyper Noesis"), ("/about/", "About")]
+       ("/hyper-engram/", "Hyper Engram"), ("/hyper-noesis/", "Hyper Noesis"), ("/blog/", "Blog"), ("/about/", "About")]
 ORG = {"@type": "Organization", "@id": ORIGIN + "/#org", "name": STACK, "alternateName": S["alt_name"], "url": ORIGIN + "/",
        "logo": ORIGIN + "/brand/logo.png", "description": S["faq"][0][1], "parentOrganization": {"@type": "Organization", "name": "CodeNinja"}}
 
@@ -80,7 +80,7 @@ def footer():
     <div><p class="mono">Platforms</p><a href="/hyper-ontology/">Hyper Ontology</a><a href="/hyper-pragma/">Hyper Pragma</a><a href="/hyper-engram/">Hyper Engram</a><a href="/hyper-noesis/">Hyper Noesis</a></div>
     <div><p class="mono">Deploy</p><a href="/deploy/">Every model we deploy</a>{models}<a href="/deploy/releases/">Release record</a></div>
     <div><p class="mono">The Stack</p><a href="{S["sov"]["path"]}">{e(S["sov"]["nav"])}</a>{langs}</div>
-    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/contact/">Contact</a></div>
+    <div><p class="mono">Company</p><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></div>
   </div>
   <p class="mono legal">© 2026 {e(STACK)}</p>
 </footer>'''
@@ -126,9 +126,10 @@ def renumber(htm):
     return re.sub(r"<b>§00</b>", f, htm)
 
 
-def hero(kicker, title, lead, extra=""):
-    return f"""<section class="film short pagehero">
-  <div class="plate" aria-hidden="true"></div>
+def hero(kicker, title, lead, extra="", img=""):
+    pic = f' style="--pic:url({img})"' if img else ""
+    return f"""<section class="film short pagehero{' pic' if img else ''}">
+  <div class="plate"{pic} aria-hidden="true"></div>
   <div class="inner">
     <p class="mono">{e(kicker)}</p>
     <h1>{e(title)}</h1>
@@ -261,7 +262,7 @@ def sovereign(lang="en"):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in v["qa"]]})
     body = "\n\n".join([
         hero(v["kicker"], v["h1"], v["qa"][0][1]),
-        sec(v["l1"], v["h_answers"], e(v["qa"][0][1]), extra=f'<div class="faq">{qa}</div>', sid="answers"),
+        sec(v["l1"], v["h_answers"], e(v["qa"][0][1]), extra=f'<div class="faq">{qa}</div>' + ('<div class="cta">' + "".join(f'<a class="btn out" href="{u}">{e(t)}</a>' for u, t in v.get("more", [])) + "</div>" if v.get("more") else ""), sid="answers"),
         sec(v["l2"], v["h_facts"], e(v["facts_lead"]), extra=f'<ol class="steps">{facts}</ol><p class="mono" style="margin-top:18px;font-size:12px">{e(v["facts_read"])}</p>', cls="tint"),
         sec(v["l3"], v["h_layers"], e(v["layers_lead"]),
             extra=f'<div class="reg"><table><thead><tr>{"".join(f"<th>{e(x)}</th>" for x in v["layers_head"])}</tr></thead><tbody>{lay}</tbody></table></div>'),
@@ -288,7 +289,7 @@ def deploy_pages():
                 ("Day 90", "Measure and hand over", "The operation is measured against its own baseline, and you hold everything that was built.")]
         steps = '<ol class="steps">' + "".join(f'<li><p class="mono">{e(w)}</p><h3>{e(t)}</h3><p>{e(d)}</p></li>' for w, t, d in rows) + "</ol>"
         facts = ('<div class="faq">' f'<h3>Maker and origin</h3><p>{e(m["maker"])}. Origin: {e(m["origin"])}.</p><h3>Size</h3><p>{e(m["size"])}</p><h3>Licence</h3><p>{e(m["licence"])}</p>'
-                 f'<p class="mono">Read on {DEPLOY_DAY}: <a href="{e(m["src"])}">{e(m["src_label"])}</a></p></div>')
+                 f'<p class="mono">Read on {m.get("read", DEPLOY_DAY)}: <a href="{e(m["src"])}">{e(m["src_label"])}</a></p></div>')
         cost = ('<div class="faq">' + "".join(f'<p>{e(t)} <a href="{e(u)}">{e(l)}</a></p>' for t, u, l in m["cost"])
                 + '<p>Servers are quoted by your hardware vendor against the hardware above. Our fee is quoted for each deployment, for one operation at a time.</p></div>')
         holds = ('<div class="faq">' + "".join(f"<p>{e(x)}.</p>" for x in [
@@ -297,7 +298,7 @@ def deploy_pages():
             f'<div class="cta"><a class="btn dark" href="/contact/?start={start}">Request this deployment</a><a class="btn out" href="/deploy/">Every model we deploy</a></div>')
         write(f'/deploy/{m["slug"]}/', f'Deploy {n} {S["page_tail"]} | {STACK}',
               f'How {STACK} deploys {n} on hardware you hold in {place}: the hardware, the environments, the stack above it, the steps and the cost.',
-              "\n\n".join([hero(f'Deploy · {m["tier"]} model', f"{n}, deployed inside your walls.", m["what"]),
+              "\n\n".join([hero(f'Deploy · {m["tier"]} model', f"{n}, deployed inside your walls.", m["what"], img=f'/assets/featured/f{DEPLOY.index(m) % 5}.jpg'),
                            sec("The model", f"What {e(n)} is, <em>from its maker.</em>", "Every fact below is read from the maker's own page and linked.", extra=facts),
                            sec("Hardware", "What it <em>runs on.</em>", e(m["hardware"]), cls="tint"),
                            sec("Environments", "Where we <em>deploy it.</em>", f"Three environments, all of them yours. The {e(who)} chooses, and the weights never leave it.", extra=envs),
@@ -314,7 +315,7 @@ def deploy_pages():
     items = ld({"@context": "https://schema.org", "@type": "ItemList", "name": f"Open weight models deployed by {STACK}",
                 "itemListElement": [{"@type": "ListItem", "position": i, "name": m["name"], "url": f'{ORIGIN}/deploy/{m["slug"]}/'} for i, m in enumerate(DEPLOY, 1)]})
     write("/deploy/", S["hub_title"], S["hub_desc"],
-          "\n\n".join([hero("Deploy", S["hub_h1"], S["hub_lead"]),
+          "\n\n".join([hero("Deploy", S["hub_h1"], S["hub_lead"], img="/assets/featured/f0.jpg"),
                        sec("Models we deploy", "Pick the model. <em>We deploy it where you are.</em>", "Each model has its own page: the hardware, the environments, the stack above it, the steps and the cost."),
                        table,
                        sec("Where it runs", S["compute_h"], e(S["compute_lead"]), extra=f'<div class="faq">{comp}</div>' + envs, cls="tint"),
@@ -322,10 +323,10 @@ def deploy_pages():
                        sec("How we work", "A managed deployment, <em>inside your environment.</em>", "Our engineers work beside yours for ninety days on one operation. At the end you hold the weights, the ontology, the agents, the memory and the means to inspect them.",
                            extra='<div class="cta"><a class="btn dark" href="/contact/?start=' + urllib.parse.quote("Deploy: help us choose a model") + '">Request a deployment</a><a class="btn out" href="/deploy/releases/">The release record</a></div>'),
                        cta_end()]) + GLIDE_JS, active="/deploy/", head=items)
-    rr = "".join(f'<tr><td class="mono">{DEPLOY_DAY}</td><td><b><a href="/deploy/{m["slug"]}/">{e(m["name"])}</a></b></td><td>{e(m["maker"])}</td><td class="mono">{e(m["released"])}</td><td><a href="{e(m["src"])}">{e(m["src_label"])}</a></td></tr>' for m in DEPLOY)
+    rr = "".join(f'<tr><td class="mono">{m.get("read", DEPLOY_DAY)}</td><td><b><a href="/deploy/{m["slug"]}/">{e(m["name"])}</a></b></td><td>{e(m["maker"])}</td><td class="mono">{e(m["released"])}</td><td><a href="{e(m["src"])}">{e(m["src_label"])}</a></td></tr>' for m in DEPLOY)
     write("/deploy/releases/", f"Model Release Record | {STACK}",
           f"The dated record of open weight models {STACK} deploys: when each was added, who makes it, when it was released and where its facts were read.",
-          "\n\n".join([hero("Deploy · Release record", "Every model, dated.", f"When a new open weight model ships, {STACK} reads the maker's page, works out how to deploy it, and adds it here."),
+          "\n\n".join([hero("Deploy · Release record", "Every model, dated.", f"When a new open weight model ships, {STACK} reads the maker's page, works out how to deploy it, and adds it here.", img="/assets/featured/f2.jpg"),
                        '<section class="wide"><div class="reg"><table><thead><tr><th>Added</th><th>Model</th><th>Maker</th><th>Maker\'s release</th><th>Source</th></tr></thead><tbody>'
                        + rr + '</tbody></table><p class="mono">A model is added once its maker has published the weights and a model card.</p></div></section>', cta_end()]) + GLIDE_JS, active="/deploy/")
 
@@ -435,6 +436,138 @@ def platform_pages():
               "\n\n".join([heroh, state, howh, models, feats, mission, plat_block(), cta_end()]) + GLIDE_JS, active=path, cls="sub pp")
 
 
+def nice_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%B')} {d.year}"
+
+
+def inline(t):
+    t = e(t)
+    t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
+    return re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t)
+
+
+def md(text):
+    """Headings, quoted lines, lists and paragraphs of one or two lines."""
+    out = []
+    for block in re.split(r"\n\s*\n", text.strip()):
+        lines = [l.rstrip() for l in block.splitlines() if l.strip()]
+        if not lines:
+            continue
+        if lines[0].startswith("## "):
+            out.append(f"<h2>{inline(lines[0][3:])}</h2>")
+        elif all(l.startswith("> ") for l in lines):
+            out.append("<blockquote><p>" + "<br>".join(inline(l[2:]) for l in lines) + "</p></blockquote>")
+        elif all(l.startswith("- ") for l in lines):
+            out.append("<ul>" + "".join(f"<li>{inline(l[2:])}</li>" for l in lines) + "</ul>")
+        else:
+            out.append("<p>" + "<br>".join(inline(l) for l in lines) + "</p>")
+    return "\n".join(out)
+
+
+def posts():
+    """Posts are data: src/posts/<slug>.md, front matter of key: value lines, then a Markdown body. Newest first."""
+    d = os.path.join(HERE, "src", "posts")
+    out = []
+    for name in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if not name.endswith(".md"):
+            continue
+        _, fm, body = open(os.path.join(d, name)).read().split("---\n", 2)
+        meta = dict(l.split(": ", 1) for l in fm.strip().splitlines() if ": " in l)
+        meta["slug"], meta["body"] = name[:-3], body.strip()
+        out.append(meta)
+    return sorted(out, key=lambda m: m["date"], reverse=True)
+
+
+def post_cards(items):
+    return '<section class="wide"><div class="posts">' + "".join(
+        f'<a href="/blog/{m["slug"]}/"><img src="{e(m["cover_photo"])}" alt="{e(m["cover_alt"])}" loading="lazy" width="1600" height="900">'
+        f'<span class="mono">{e(nice_date(m["date"]))} · {e(m["institution"])}</span><h3>{e(m["title"])}</h3>'
+        f'<p>{e(m["description"])}</p><i>→</i></a>' for m in items) + "</div></section>"
+
+
+def blog():
+    """Move of 18 Dec 2026: the blog every Stack carries. One public problem in the country per post, the design that solves it, the sovereign AI page."""
+    ps = posts()
+    if not ps:
+        return ps
+    sp = S["sov"]["path"]
+    for m in ps:
+        url = f'{ORIGIN}/blog/{m["slug"]}/'
+        art = {"@context": "https://schema.org", "@type": "Article", "headline": m["title"], "description": m["description"],
+               "datePublished": m["date"], "dateModified": m["date"], "image": [ORIGIN + m["cover_photo"]], "mainEntityOfPage": url,
+               "author": {"@type": "Person", "name": "Muhammad Umar"},
+               "publisher": {"@type": "Organization", "name": STACK, "url": ORIGIN, "logo": {"@type": "ImageObject", "url": ORIGIN + "/brand/logo.png"}}}
+        links = f'<a class="btn dark" href="{e(m["architecture_url"])}">{e(m.get("architecture_label", "Read the reference design"))}</a><a class="btn out" href="{sp}">{e(S["sov"]["nav"])}</a>'
+        if m.get("deploy_url"):
+            links += f'<a class="btn out" href="{e(m["deploy_url"])}">{e(m.get("deploy_label", "Deploy the model"))}</a>'
+        body = "\n\n".join([
+            hero(f'Blog · {m["institution"]}', m["title"], m["subtitle"]),
+            f"""<section class="post">
+  <article class="post-in">
+    <figure class="cover"><img src="{e(m["cover_photo"])}" alt="{e(m["cover_alt"])}" width="1600" height="900">
+      <figcaption class="mono">{e(m["cover_credit"])}</figcaption></figure>
+    <p class="mono by">{e(nice_date(m["date"]))} · Muhammad Umar · Cofounder, {e(STACK)}</p>
+{md(m["body"])}
+    <div class="cta">{links}</div>
+  </article>
+</section>""", cta_end()]) + GLIDE_JS
+        write(f'/blog/{m["slug"]}/', f'{m.get("seo_title") or m["title"]} | {STACK}', m["description"], body, active="/blog/", head=ld(art))
+    write("/blog/", S["blog"]["title"], S["blog"]["desc"],
+          "\n\n".join([hero("Blog", S["blog"]["h1"], S["blog"]["lead"], img="/assets/featured/f3.jpg"), post_cards(ps), cta_end()]) + GLIDE_JS, active="/blog/")
+    return ps
+
+
+def definition(lang="en"):
+    """Move 34 (18 Dec 2026): a citable, versioned definition of the country's sovereign AI, four tests, DefinedTerm data; one page per language."""
+    v = S["definition"] if lang == "en" else S["definition_" + lang]
+    url = ORIGIN + v["path"]
+    tests = "".join(f"<h3>{i}. {e(t)}</h3><p>{e(d)}</p>" for i, (t, d) in enumerate(v["tests"], 1))
+    plain = f'Muhammad Umar. {v["cite_title"]}, version {v["version"]}. {STACK}, {v["date_text"]}. {url}'
+    bib = ("@misc{" + DOMAIN.split(".")[0] + "_definition_" + v["version"].replace(".", "_") + ",\n  author = {Umar, Muhammad},\n  title = {" + v["cite_title"] + ", version " + v["version"]
+           + "},\n  publisher = {" + STACK + "},\n  year = {2026},\n  month = dec,\n  url = {" + url + "}\n}")
+    cite = f'<div class="faq"><h3>{e(v["l_plain"])}</h3><p class="mono">{e(plain)}</p><h3>BibTeX</h3><pre class="mono">{e(bib)}</pre></div>'
+    log = (f'<section class="wide"><div class="reg"><table><thead><tr>{"".join(f"<th>{e(x)}</th>" for x in v["log_head"])}</tr></thead><tbody>'
+           f'<tr><td class="mono">{e(v["version"])}</td><td class="mono">{e(v["date_text"])}</td><td>{e(v["log_first"])}</td></tr></tbody></table></div></section>')
+    head = ld({"@context": "https://schema.org", "@type": "DefinedTerm", "name": v["term"], "description": v["text"], "url": url, "inLanguage": lang,
+               "termCode": v["code"], "version": v["version"], "dateModified": v["date"],
+               "inDefinedTermSet": {"@type": "DefinedTermSet", "name": f"{STACK} definitions", "url": ORIGIN + S["sov"]["path"]},
+               "author": {"@type": "Person", "name": "Muhammad Umar"}, "publisher": {"@type": "Organization", "name": STACK, "url": ORIGIN}})
+    body = "\n\n".join([
+        hero(v["kicker"], v["h1"], v["text"]),
+        sec(v["l1"], v["h_tests"], e(v["tests_lead"]), extra=f'<div class="faq">{tests}</div>'),
+        sec(v["l2"], v["h_cite"], e(v["cite_lead"]), extra=cite, cls="tint"),
+        log,
+        sec(v["l3"], v["h_next"], e(v["next_lead"]),
+            extra='<div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div>"),
+        cta_end(lang)]) + GLIDE_JS
+    write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], head=head, lang=lang)
+
+
+def clauses():
+    """Move 35 (18 Dec 2026): AI clauses an officer pastes into a tender, Copy all, a plain text file and a prefilled request."""
+    c = S["clauses"]
+    txt = c["txt_title"] + "\nSource: " + ORIGIN + c["path"] + "\n\n" + "\n\n".join(
+        f"{i}. {t}\nClause: {cl}\nThe bidder answers: {a}" for i, (t, cl, a) in enumerate(c["items"], 1)) + "\n"
+    fname = c["path"].strip("/").split("/")[-1] + ".txt"
+    open(os.path.join(HERE, fname), "w").write(txt)
+    items = '<ol class="steps">' + "".join(
+        f'<li><p class="mono">Clause {i}</p><h3>{e(t)}</h3><p>{e(cl)}</p><p class="mono">The bidder answers: {e(a)}</p></li>' for i, (t, cl, a) in enumerate(c["items"], 1)) + "</ol>"
+    start = urllib.parse.quote(c["start"])
+    tools = (f'<div class="cta"><button class="btn dark" id="tc-copy" type="button">Copy all clauses</button><a class="btn out" href="/{fname}" download>Download as plain text</a>'
+             f'<a class="btn out" href="/contact/?start={start}">Request a deployment before the tender</a></div><p class="mono" id="tc-msg" aria-live="polite"></p>')
+    js = ("<script>(function(){var T=" + json.dumps(txt) + ";var b=document.getElementById('tc-copy'),m=document.getElementById('tc-msg');"
+          "b.addEventListener('click',function(){var ok=function(){m.textContent='All clauses copied. Paste them into your tender.';try{if(window.gtag)gtag('event','clauses_copied',{})}catch(x){}};"
+          "if(navigator.clipboard){navigator.clipboard.writeText(T).then(ok,function(){m.textContent='Copy blocked by the browser. Use the plain text download.'})}else{m.textContent='Use the plain text download.'}})})();</script>")
+    body = "\n\n".join([
+        hero(c["kicker"], c["h1"], c["lead"]),
+        sec("The clauses", c["h_items"], e(c["items_lead"]), extra=items + tools + js),
+        sec("Before the tender", c["h_next"], e(c["next_lead"]),
+            extra='<div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(c["next"])) + "</div>", cls="tint"),
+        cta_end()]) + GLIDE_JS
+    write(c["path"], c["title"], c["desc"], body, active=S["sov"]["path"])
+
+
 def about():
     qa = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in S["faq"])
     head = ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in S["faq"]]}) + ld(dict({"@context": "https://schema.org"}, **ORG))
@@ -541,8 +674,16 @@ def main():
     for lang in S.get("langs", []):
         home(lang, S["home"][lang]["path"])
         sovereign(lang)
+    if "definition" in S:
+        definition()
+        for lang in S.get("langs", []):
+            if "definition_" + lang in S:
+                definition(lang)
+    if "clauses" in S:
+        clauses()
     deploy_pages()
     platform_pages()
+    blog()
     about()
     contact()
     outputs()

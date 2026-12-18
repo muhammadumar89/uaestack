@@ -14,6 +14,8 @@ Added Model Maker Maker's release Source
 
 17 December 2026 Jais 3 7B Institute of Foundation Models, MBZUAI 15 October 2026 The maker's announcement 
 
+18 December 2026 Falcon OCR Technology Innovation Institute February 2026, version 1.5 in September 2026 Falcon OCR model card 
+
 A model is added once its maker has published the weights and a model card. 
 
 Start here 

@@ -18,6 +18,8 @@ Jais 3 375B Institute of Foundation Models, MBZUAI United Arab Emirates Frontier
 
 Jais 3 7B Institute of Foundation Models, MBZUAI United Arab Emirates Local One GPU 15 October 2026 
 
+Falcon OCR Technology Innovation Institute United Arab Emirates Local One GPU, at the site February 2026, version 1.5 in September 2026 
+
 Open weight models made in the UAE come first on UAE Stack. Others are added where they fit, each with its origin stated. Facts read on 17 December 2026. The release record §02 Where it runs 
 
 ## Compute in the Emirates, at national scale. 

@@ -248,7 +248,17 @@
   "l4": "The models",
   "h_models": "Made in the Emirates, <em>deployed where you are.</em>",
   "models_lead": "UAE Stack deploys open weight models made in the Emirates first, from the largest to the smallest.",
-  "deploy_btn": "Every model we deploy"
+  "deploy_btn": "Every model we deploy",
+  "more": [
+   [
+    "/uae-sovereign-ai/water-tender-clauses/",
+    "AI tender clauses for water and power"
+   ],
+   [
+    "/blog/",
+    "The blog"
+   ]
+  ]
  },
  "faq": [
   [
@@ -368,28 +378,132 @@
     ]
    ],
    "local": "Jais 3 7B is the local track: one GPU, no cloud, no network path out."
+  },
+  {
+   "slug": "falcon-ocr",
+   "name": "Falcon OCR",
+   "maker": "Technology Innovation Institute",
+   "origin": "United Arab Emirates",
+   "tier": "Local",
+   "released": "February 2026, version 1.5 in September 2026",
+   "what": "Falcon OCR is an open weight document reading model from the Technology Innovation Institute in Abu Dhabi: from a picture of a page it returns plain text, tables as HTML and formulas as LaTeX.",
+   "size": "270 million parameters, one vision and language model that reads the page and writes the text.",
+   "licence": "Apache 2.0.",
+   "hardware": "Falcon OCR is small enough to run on one GPU at the site, and TII publishes a container for serving it.",
+   "hw_short": "One GPU, at the site",
+   "src": "https://huggingface.co/tiiuae/Falcon-OCR",
+   "src_label": "Falcon OCR model card",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/tiiuae/Falcon-OCR",
+     "The weights"
+    ]
+   ],
+   "local": "Falcon OCR runs on one machine where the paper is: a plant office, a terminal or an archive room, with no link out.",
+   "read": "18 December 2026"
   }
  ],
  "fit": {
   "pragma": {
    "k2-horizon-375b": "K2 Horizon is built for tool use and long tasks, so Hyper Pragma gives it the work that runs across many steps and routes each action it drafts to a named approver.",
    "jais-3-375b": "Jais 3 is trained to work as an agent in Arabic: it reads an Arabic contract, calls a tool and hands back the result. Hyper Pragma runs it wherever the records and the people work in Arabic.",
-   "jais-3-7b": "Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out."
+   "jais-3-7b": "Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out.",
+   "falcon-ocr": "Falcon OCR reads; it does not decide. Hyper Pragma hands each page it reads to an agent on Jais 3, which drafts the next step for a named officer to approve."
   },
   "ontology": {
    "k2-horizon-375b": "A context window of 512,000 tokens is only useful if the model knows what it is reading. Hyper Ontology hands K2 Horizon the objects, the links and the legal actions first.",
    "jais-3-375b": "Hyper Ontology names every object in Arabic and in English, so Jais 3 reads the operation in the language of its own records.",
-   "jais-3-7b": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly."
+   "jais-3-7b": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly.",
+   "falcon-ocr": "A scanned permit or inspection sheet becomes useful when its fields land on the right object. Hyper Ontology maps each table Falcon OCR returns to the asset, the site and the work order it describes."
   },
   "engram": {
    "k2-horizon-375b": "Every plan K2 Horizon drafts and every correction an officer makes is kept. That record is the teaching material for the model you will own.",
    "jais-3-375b": "Corrections arrive in the Arabic your people actually use. Hyper Engram keeps them exactly as they were written.",
-   "jais-3-7b": "The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU."
+   "jais-3-7b": "The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU.",
+   "falcon-ocr": "Every correction an officer makes to a read page is kept by Hyper Engram, so the documents of your own institution are read better each month."
   },
   "noesis": {
    "k2-horizon-375b": "K2 Horizon ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
    "jais-3-375b": "Jais 3 is released with its checkpoints and training recipes, so Hyper Noesis starts from a model whose making is already on the record.",
-   "jais-3-7b": "Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand."
+   "jais-3-7b": "Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand.",
+   "falcon-ocr": "At 270 million parameters under Apache 2.0, the whole model can be opened. Hyper Noesis inspects what it attends to on a page it misread."
   }
+ },
+ "blog": {
+  "title": "Blog | UAE Sovereign AI at Work | UAE Stack",
+  "desc": "One public problem in the Emirates in every post, and the design that solves it on open weight models made in the Emirates.",
+  "h1": "One problem at a time, solved in the open.",
+  "lead": "Each post takes one dated public problem in the Emirates and shows how an institution solves it on models made in the Emirates, on hardware it holds."
+ },
+ "clauses": {
+  "path": "/uae-sovereign-ai/water-tender-clauses/",
+  "title": "AI Tender Clauses for UAE Water and Power | UAE Stack",
+  "desc": "Eight AI clauses a water or power producer in the Emirates can paste into a tender for new desalination capacity, each with the line a bidder must answer.",
+  "kicker": "AI tender clauses",
+  "h1": "Eight AI clauses for your water and power tenders.",
+  "lead": "Written for the officer who drafts a tender for new desalination, transmission or storage in the Emirates. Paste them in, and every bid answers the same questions about who owns the AI.",
+  "h_items": "What every bidder <em>must answer.</em>",
+  "items_lead": "Each clause states what the institution holds. Each answer line is what the bidder writes back, so bids are compared on ownership, not on slides.",
+  "txt_title": "AI tender clauses for water and power in the Emirates",
+  "start": "Tender clauses: ",
+  "items": [
+   [
+    "Open weight models held by the institution",
+    "The models used in the system are open weight models, hosted on hardware the institution controls in the UAE. The institution holds the weights and may run them without the bidder.",
+    "Name each model, its maker, its licence, and where its weights will sit on the last day of the contract."
+   ],
+   [
+    "Data and processing inside the UAE",
+    "Every record the system reads and every computation it runs stays inside the UAE, under UAE law, inside the institution's own perimeter or a facility it names.",
+    "Show where each record is stored and processed, and confirm no call leaves the country."
+   ],
+   [
+    "The ontology in the institution's own repository",
+    "The model of the operation (plants, pumps, lines, reservoirs, meters and the rules between them) is delivered as code in a repository the institution owns.",
+    "Give the repository, its format, and how the institution's engineers change it without the bidder."
+   ],
+   [
+    "A named officer approves every action",
+    "Agents draft. Every consequential action, such as an exchange between providers or an isolation, routes to a named officer of the institution, and every draft, approval and rejection is on the record.",
+    "Describe the approval path and show the record of one approved and one rejected draft."
+   ],
+   [
+    "Memory kept by the institution",
+    "What the system learns in operation (its memory, its feedback and its record of decisions) stays with the institution and is not reused by the bidder elsewhere.",
+    "State where the memory is kept and confirm it is not reused outside the institution."
+   ],
+   [
+    "Operational technology stays separate",
+    "The AI reads from operational systems through a path the institution controls and writes nothing to a control system without the named officer's approval.",
+    "Draw the path from each control system to the AI and show where the officer's approval sits."
+   ],
+   [
+    "Handover at contract end",
+    "At contract end the institution holds the models, the ontology, the rules, the records and the memory, and the system keeps running without the bidder.",
+    "List what the institution holds on the last day and how it proves the system runs without the bidder."
+   ],
+   [
+    "A ninety day trial against the institution's own baseline",
+    "Before any larger contract, one operation runs a ninety day trial measured against the baseline the institution records in week one, in its own numbers.",
+    "Describe the trial operation, the baseline measure and who decides at day ninety."
+   ]
+  ],
+  "h_next": "Test the clauses on <em>one operation first.</em>",
+  "next_lead": "A ninety day deployment on one operation shows what each clause looks like in practice, measured against your own baseline.",
+  "next": [
+   [
+    "/uae-sovereign-ai/",
+    "UAE sovereign AI, in full"
+   ],
+   [
+    "/blog/desalination-network-uae/",
+    "A third more water, one network"
+   ],
+   [
+    "/deploy/",
+    "Every model we deploy"
+   ]
+  ]
  }
 }

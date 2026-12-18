@@ -76,6 +76,16 @@ One GPU
 
 Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand. 
 
+- 
+
+Local model 
+
+### Falcon OCR 
+
+One GPU, at the site 
+
+At 270 million parameters under Apache 2.0, the whole model can be opened. Hyper Noesis inspects what it attends to on a page it misread. 
+
 Every model we deploy 
 
 /0.1 

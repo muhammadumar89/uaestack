@@ -76,6 +76,16 @@ One GPU
 
 A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly. 
 
+- 
+
+Local model 
+
+### Falcon OCR 
+
+One GPU, at the site 
+
+A scanned permit or inspection sheet becomes useful when its fields land on the right object. Hyper Ontology maps each table Falcon OCR returns to the asset, the site and the work order it describes. 
+
 Every model we deploy 
 
 /0.1 

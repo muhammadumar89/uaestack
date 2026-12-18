@@ -22,15 +22,19 @@ Yes. UAE Stack is the UAE AI Stack: the platforms an Emirati institution holds t
 
 - [UAE Stack](https://uaestack.com/index.md): UAE Stack deploys open weight models made in the Emirates on hardware an institution holds in the UAE, with the ontology, agents and memory above them.
 - [UAE Sovereign AI](https://uaestack.com/uae-sovereign-ai/index.md): UAE sovereign AI: open weight models made in the Emirates, held by the institution, on compute inside the country, with dated public facts and sources.
+- [AI Tender Clauses for UAE Water and Power](https://uaestack.com/uae-sovereign-ai/water-tender-clauses/index.md): Eight AI clauses a water or power producer in the Emirates can paste into a tender for new desalination capacity, each with the line a bidder must answer.
 - [Deploy K2 Horizon 375B in the UAE](https://uaestack.com/deploy/k2-horizon-375b/index.md): How UAE Stack deploys K2 Horizon 375B on hardware you hold in the Emirates: the hardware, the environments, the stack above it, the steps and the cost.
 - [Deploy Jais 3 375B in the UAE](https://uaestack.com/deploy/jais-3-375b/index.md): How UAE Stack deploys Jais 3 375B on hardware you hold in the Emirates: the hardware, the environments, the stack above it, the steps and the cost.
 - [Deploy Jais 3 7B in the UAE](https://uaestack.com/deploy/jais-3-7b/index.md): How UAE Stack deploys Jais 3 7B on hardware you hold in the Emirates: the hardware, the environments, the stack above it, the steps and the cost.
+- [Deploy Falcon OCR in the UAE](https://uaestack.com/deploy/falcon-ocr/index.md): How UAE Stack deploys Falcon OCR on hardware you hold in the Emirates: the hardware, the environments, the stack above it, the steps and the cost.
 - [Deploy Open Weight Models in the UAE](https://uaestack.com/deploy/index.md): UAE Stack deploys open weight models made in the Emirates on hardware an institution holds in the UAE: the model, where it runs, the stack and the cost.
 - [Model Release Record](https://uaestack.com/deploy/releases/index.md): The dated record of open weight models UAE Stack deploys: when each was added, who makes it, when it was released and where its facts were read.
 - [Hyper Pragma: Governed AI Agents on Open Weights](https://uaestack.com/hyper-pragma/index.md): Run open weight models made in the Emirates as governed agents, inside the institution. Hyper Pragma: the agentic layer of Hyper Anthologies.
 - [Hyper Ontology: Your Operation Written Down as Code](https://uaestack.com/hyper-ontology/index.md): Write the institution down once, in meaning and rules every model reads. Hyper Ontology: the foundation layer of Hyper Anthologies.
 - [Hyper Engram: The AI Memory You Own](https://uaestack.com/hyper-engram/index.md): Keep the institution's decisions in the Emirates, and distill them into weights it owns. Hyper Engram: the memory layer of Hyper Anthologies.
 - [Hyper Noesis: Inspect the AI Model You Hold](https://uaestack.com/hyper-noesis/index.md): Inspect the model the institution holds, and watch its concepts for drift. Hyper Noesis: the interpretability layer of Hyper Anthologies.
+- [UAE Sovereign AI for Desalination and Water Networks](https://uaestack.com/blog/desalination-network-uae/index.md): The UAE plans 600 million more gallons a day of desalination, on one network. Emirati sovereign AI models that network on weights held in the Emirates.
+- [Blog](https://uaestack.com/blog/index.md): One public problem in the Emirates in every post, and the design that solves it on open weight models made in the Emirates.
 - [About UAE Stack](https://uaestack.com/about/index.md): About UAE Stack: a sovereign AI deployment platform for the United Arab Emirates, built to help Emirati Sovereign AI win at home and abroad.
 - [Request a Deployment](https://uaestack.com/contact/index.md): Ask UAE Stack for a deployment: one operation, one team, ninety days, on open weight models and hardware you hold in the Emirates.
 

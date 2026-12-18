@@ -76,6 +76,16 @@ One GPU
 
 Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out. 
 
+- 
+
+Local model 
+
+### Falcon OCR 
+
+One GPU, at the site 
+
+Falcon OCR reads; it does not decide. Hyper Pragma hands each page it reads to an agent on Jais 3, which drafts the next step for a named officer to approve. 
+
 Every model we deploy 
 
 /0.1 

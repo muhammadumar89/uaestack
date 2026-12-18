@@ -1,0 +1,34 @@
+AI tender clauses for water and power in the Emirates
+Source: https://uaestack.com/uae-sovereign-ai/water-tender-clauses/
+
+1. Open weight models held by the institution
+Clause: The models used in the system are open weight models, hosted on hardware the institution controls in the UAE. The institution holds the weights and may run them without the bidder.
+The bidder answers: Name each model, its maker, its licence, and where its weights will sit on the last day of the contract.
+
+2. Data and processing inside the UAE
+Clause: Every record the system reads and every computation it runs stays inside the UAE, under UAE law, inside the institution's own perimeter or a facility it names.
+The bidder answers: Show where each record is stored and processed, and confirm no call leaves the country.
+
+3. The ontology in the institution's own repository
+Clause: The model of the operation (plants, pumps, lines, reservoirs, meters and the rules between them) is delivered as code in a repository the institution owns.
+The bidder answers: Give the repository, its format, and how the institution's engineers change it without the bidder.
+
+4. A named officer approves every action
+Clause: Agents draft. Every consequential action, such as an exchange between providers or an isolation, routes to a named officer of the institution, and every draft, approval and rejection is on the record.
+The bidder answers: Describe the approval path and show the record of one approved and one rejected draft.
+
+5. Memory kept by the institution
+Clause: What the system learns in operation (its memory, its feedback and its record of decisions) stays with the institution and is not reused by the bidder elsewhere.
+The bidder answers: State where the memory is kept and confirm it is not reused outside the institution.
+
+6. Operational technology stays separate
+Clause: The AI reads from operational systems through a path the institution controls and writes nothing to a control system without the named officer's approval.
+The bidder answers: Draw the path from each control system to the AI and show where the officer's approval sits.
+
+7. Handover at contract end
+Clause: At contract end the institution holds the models, the ontology, the rules, the records and the memory, and the system keeps running without the bidder.
+The bidder answers: List what the institution holds on the last day and how it proves the system runs without the bidder.
+
+8. A ninety day trial against the institution's own baseline
+Clause: Before any larger contract, one operation runs a ninety day trial measured against the baseline the institution records in week one, in its own numbers.
+The bidder answers: Describe the trial operation, the baseline measure and who decides at day ninety.
