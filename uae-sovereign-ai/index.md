@@ -82,7 +82,7 @@ Talent The engineers who build and change every layer The institution's own engi
 
 ## Made in the Emirates, deployed where you are. 
 
-UAE Stack deploys open weight models made in the Emirates first, from the largest to the smallest. K2 Horizon 375B Jais 3 375B Jais 3 7B Falcon OCR Every model we deploy 
+UAE Stack deploys open weight models made in the Emirates first, from the largest to the smallest. K2 Horizon 375B Jais 3 375B Jais 3 7B Falcon OCR Falcon Perception Every model we deploy 
 
 Hyper Anthologies · The platform Emirati institutions hold 
 

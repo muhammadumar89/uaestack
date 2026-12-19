@@ -86,6 +86,16 @@ One GPU, at the site
 
 A scanned permit or inspection sheet becomes useful when its fields land on the right object. Hyper Ontology maps each table Falcon OCR returns to the asset, the site and the work order it describes. 
 
+- 
+
+Local model 
+
+### Falcon Perception 
+
+One GPU at the site 
+
+Each mask Falcon Perception returns becomes an observation on an object in the ontology: this valve, this bay, this pallet, so a picture lands on the record it belongs to. 
+
 Every model we deploy 
 
 /0.1 

@@ -86,6 +86,16 @@ One GPU, at the site
 
 Every correction an officer makes to a read page is kept by Hyper Engram, so the documents of your own institution are read better each month. 
 
+- 
+
+Local model 
+
+### Falcon Perception 
+
+One GPU at the site 
+
+Each time an inspector confirms or rejects a mask, Hyper Engram keeps it, so the next inspection of the same asset starts from what was decided. 
+
 Every model we deploy 
 
 /0.1 

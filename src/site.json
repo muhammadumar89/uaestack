@@ -402,6 +402,30 @@
    ],
    "local": "Falcon OCR runs on one machine where the paper is: a plant office, a terminal or an archive room, with no link out.",
    "read": "18 December 2026"
+  },
+  {
+   "slug": "falcon-perception",
+   "name": "Falcon Perception",
+   "maker": "Technology Innovation Institute",
+   "origin": "United Arab Emirates",
+   "tier": "Local",
+   "released": "February 2026, with a post trained revision dated 19 August 2026",
+   "what": "Falcon Perception is an open weight vision language model from the Technology Innovation Institute in Abu Dhabi. Given an image and a plain question, it finds every matching object and returns a mask for each one, pixel by pixel.",
+   "size": "0.6 billion parameters. A revision post trained by reinforcement learning is published for dense scenes of up to 500 objects in one image.",
+   "licence": "Apache 2.0.",
+   "hardware": "At 0.6 billion parameters it runs on one GPU at the site, beside the cameras it reads.",
+   "hw_short": "One GPU at the site",
+   "src": "https://huggingface.co/tiiuae/Falcon-Perception",
+   "src_label": "Falcon Perception model card",
+   "cost": [
+    [
+     "The weights are free of charge under Apache 2.0.",
+     "https://huggingface.co/tiiuae/Falcon-Perception",
+     "The weights"
+    ]
+   ],
+   "local": "Falcon Perception is the local model: it runs beside the cameras, and a larger model in the hall explains what it found.",
+   "read": "19 December 2026"
   }
  ],
  "fit": {
@@ -409,25 +433,29 @@
    "k2-horizon-375b": "K2 Horizon is built for tool use and long tasks, so Hyper Pragma gives it the work that runs across many steps and routes each action it drafts to a named approver.",
    "jais-3-375b": "Jais 3 is trained to work as an agent in Arabic: it reads an Arabic contract, calls a tool and hands back the result. Hyper Pragma runs it wherever the records and the people work in Arabic.",
    "jais-3-7b": "Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out.",
-   "falcon-ocr": "Falcon OCR reads; it does not decide. Hyper Pragma hands each page it reads to an agent on Jais 3, which drafts the next step for a named officer to approve."
+   "falcon-ocr": "Falcon OCR reads; it does not decide. Hyper Pragma hands each page it reads to an agent on Jais 3, which drafts the next step for a named officer to approve.",
+   "falcon-perception": "Falcon Perception turns a camera frame and a plain question into a mask for every match, so Hyper Pragma gives an inspection agent eyes at the site and routes what it finds to a named approver."
   },
   "ontology": {
    "k2-horizon-375b": "A context window of 512,000 tokens is only useful if the model knows what it is reading. Hyper Ontology hands K2 Horizon the objects, the links and the legal actions first.",
    "jais-3-375b": "Hyper Ontology names every object in Arabic and in English, so Jais 3 reads the operation in the language of its own records.",
    "jais-3-7b": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly.",
-   "falcon-ocr": "A scanned permit or inspection sheet becomes useful when its fields land on the right object. Hyper Ontology maps each table Falcon OCR returns to the asset, the site and the work order it describes."
+   "falcon-ocr": "A scanned permit or inspection sheet becomes useful when its fields land on the right object. Hyper Ontology maps each table Falcon OCR returns to the asset, the site and the work order it describes.",
+   "falcon-perception": "Each mask Falcon Perception returns becomes an observation on an object in the ontology: this valve, this bay, this pallet, so a picture lands on the record it belongs to."
   },
   "engram": {
    "k2-horizon-375b": "Every plan K2 Horizon drafts and every correction an officer makes is kept. That record is the teaching material for the model you will own.",
    "jais-3-375b": "Corrections arrive in the Arabic your people actually use. Hyper Engram keeps them exactly as they were written.",
    "jais-3-7b": "The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU.",
-   "falcon-ocr": "Every correction an officer makes to a read page is kept by Hyper Engram, so the documents of your own institution are read better each month."
+   "falcon-ocr": "Every correction an officer makes to a read page is kept by Hyper Engram, so the documents of your own institution are read better each month.",
+   "falcon-perception": "Each time an inspector confirms or rejects a mask, Hyper Engram keeps it, so the next inspection of the same asset starts from what was decided."
   },
   "noesis": {
    "k2-horizon-375b": "K2 Horizon ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
    "jais-3-375b": "Jais 3 is released with its checkpoints and training recipes, so Hyper Noesis starts from a model whose making is already on the record.",
    "jais-3-7b": "Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand.",
-   "falcon-ocr": "At 270 million parameters under Apache 2.0, the whole model can be opened. Hyper Noesis inspects what it attends to on a page it misread."
+   "falcon-ocr": "At 270 million parameters under Apache 2.0, the whole model can be opened. Hyper Noesis inspects what it attends to on a page it misread.",
+   "falcon-perception": "Falcon Perception ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand."
   }
  },
  "blog": {

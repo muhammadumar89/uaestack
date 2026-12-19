@@ -16,6 +16,8 @@ Added Model Maker Maker's release Source
 
 18 December 2026 Falcon OCR Technology Innovation Institute February 2026, version 1.5 in September 2026 Falcon OCR model card 
 
+19 December 2026 Falcon Perception Technology Innovation Institute February 2026, with a post trained revision dated 19 August 2026 Falcon Perception model card 
+
 A model is added once its maker has published the weights and a model card. 
 
 Start here 

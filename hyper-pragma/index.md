@@ -86,6 +86,16 @@ One GPU, at the site
 
 Falcon OCR reads; it does not decide. Hyper Pragma hands each page it reads to an agent on Jais 3, which drafts the next step for a named officer to approve. 
 
+- 
+
+Local model 
+
+### Falcon Perception 
+
+One GPU at the site 
+
+Falcon Perception turns a camera frame and a plain question into a mask for every match, so Hyper Pragma gives an inspection agent eyes at the site and routes what it finds to a named approver. 
+
 Every model we deploy 
 
 /0.1 
