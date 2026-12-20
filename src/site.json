@@ -255,6 +255,10 @@
     "AI tender clauses for water and power"
    ],
    [
+    "/uae-open-weight-models/",
+    "Open weight models made in the Emirates"
+   ],
+   [
     "/blog/",
     "The blog"
    ]
@@ -531,6 +535,41 @@
    [
     "/deploy/",
     "Every model we deploy"
+   ]
+  ]
+ },
+ "register": {
+  "path": "/uae-open-weight-models/",
+  "title": "UAE Open Weight Models: A Dated Register | UAE Stack",
+  "desc": "A dated register of open weight models made in the Emirates: maker, size, licence, release date and source, each row linked to its deployment page.",
+  "kicker": "The register",
+  "h1": "Open weight models made in the Emirates.",
+  "lead": "One row for each open weight model made in the Emirates that we deploy, with its maker, size, licence, release date and the maker's own page. Makers are named as makers only.",
+  "l2": "The register",
+  "h2": "Every row, <em>from the maker's own page.</em>",
+  "note": "Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs.",
+  "head": [
+   "Model",
+   "Maker",
+   "Size",
+   "Licence",
+   "Released",
+   "Source"
+  ],
+  "origin": "United Arab Emirates",
+  "date": "2026-12-20",
+  "next": [
+   [
+    "/uae-sovereign-ai/",
+    "UAE sovereign AI"
+   ],
+   [
+    "/deploy/",
+    "Every model we deploy"
+   ],
+   [
+    "/deploy/releases/",
+    "The release record"
    ]
   ]
  }

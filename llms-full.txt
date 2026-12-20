@@ -115,7 +115,7 @@ It starts with one operation and one team. Our engineers write that operation do
 
 ### Who deploys sovereign AI in the UAE? 
 
-UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. AI tender clauses for water and power The blog §02 The facts, dated 
+UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. AI tender clauses for water and power Open weight models made in the Emirates The blog §02 The facts, dated 
 
 ## The public record, read for an institution. 
 
@@ -310,6 +310,40 @@ The bidder answers: Describe the trial operation, the baseline measure and who d
 ## Test the clauses on one operation first. 
 
 A ninety day deployment on one operation shows what each clause looks like in practice, measured against your own baseline. UAE sovereign AI, in full A third more water, one network Every model we deploy 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/uae-open-weight-models/
+
+The register 
+
+# Open weight models made in the Emirates. 
+
+One row for each open weight model made in the Emirates that we deploy, with its maker, size, licence, release date and the maker's own page. Makers are named as makers only. §01 The register 
+
+## Every row, from the maker's own page. 
+
+Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs. 
+
+Model Maker Size Licence Released Source 
+
+K2 Horizon 375B Institute of Foundation Models, MBZUAI 375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. Apache 2.0. 2026 The maker's model catalogue 
+
+Jais 3 375B Institute of Foundation Models, MBZUAI 375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0, with the checkpoints and training recipes published. 15 October 2026 The maker's announcement 
+
+Jais 3 7B Institute of Foundation Models, MBZUAI 7 billion parameters and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0. 15 October 2026 The maker's announcement 
+
+Falcon OCR Technology Innovation Institute 270 million parameters, one vision and language model that reads the page and writes the text. Apache 2.0. February 2026, version 1.5 in September 2026 Falcon OCR model card 
+
+Falcon Perception Technology Innovation Institute 0.6 billion parameters. A revision post trained by reinforcement learning is published for dense scenes of up to 500 objects in one image. Apache 2.0. February 2026, with a post trained revision dated 19 August 2026 Falcon Perception model card 
+
+Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs. UAE sovereign AI Every model we deploy The release record 
 
 Start here 
 

@@ -544,6 +544,44 @@ def definition(lang="en"):
     write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], head=head, lang=lang)
 
 
+def glossary(lang="en"):
+    """Move 39 (20 Dec 2026): twelve terms of the country's sovereign AI, one sentence each, DefinedTermSet data; one page per language."""
+    v = S["glossary"] if lang == "en" else S["glossary_" + lang]
+    url = ORIGIN + v["path"]
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    items = "".join(f'<h3 id="{slug(t)}">{e(t)}</h3><p>{e(dfn)}</p>' for t, dfn in v["terms"])
+    head = ld({"@context": "https://schema.org", "@type": "DefinedTermSet", "name": v["set_name"], "url": url, "inLanguage": lang, "dateModified": v["date"],
+               "author": {"@type": "Person", "name": "Muhammad Umar"}, "publisher": {"@type": "Organization", "name": STACK, "url": ORIGIN},
+               "hasDefinedTerm": [{"@type": "DefinedTerm", "name": t, "description": dfn, "url": url + "#" + slug(t)} for t, dfn in v["terms"]]})
+    body = "\n\n".join([
+        hero(v["kicker"], v["h1"], v["lead"]),
+        sec(v["l2"], v["h2"], e(v["lead"]), extra=f'<div class="faq">{items}</div>' + '<div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div>"),
+        cta_end(lang)]) + GLIDE_JS
+    write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], head=head, lang=lang)
+
+
+def register():
+    """Move 40 (20 Dec 2026): a dated register of open weight models made in the country, one row each, Dataset JSON-LD, each row linked to its /deploy/ page."""
+    v = S["register"]
+    url = ORIGIN + v["path"]
+    ms = [m for m in S["models"] if m.get("origin") == v["origin"]]
+    rows = "".join(f'<tr><td><a href="/deploy/{m["slug"]}/"><b>{e(m["name"])}</b></a></td><td>{e(m["maker"])}</td><td>{e(m["size"])}</td><td>{e(m["licence"])}</td>'
+                   f'<td class="mono">{e(m["released"])}</td><td><a href="{e(m["src"])}">{e(m.get("src_label", "The maker"))}</a></td></tr>' for m in ms)
+    table = (f'<section class="wide"><div class="reg"><table><thead><tr>{"".join(f"<th>{e(h)}</th>" for h in v["head"])}</tr></thead><tbody>{rows}</tbody></table>'
+             f'<p class="mono">{e(v["note"])}</p></div></section>')
+    head = ld({"@context": "https://schema.org", "@type": "Dataset", "name": v["title"].split(" | ")[0], "description": v["desc"], "url": url, "dateModified": v["date"],
+               "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Muhammad Umar"},
+               "publisher": {"@type": "Organization", "name": STACK, "url": ORIGIN}, "isBasedOn": sorted({m["src"] for m in ms}),
+               "variableMeasured": v["head"][1:5]})
+    body = "\n\n".join([
+        hero(v["kicker"], v["h1"], v["lead"]),
+        sec(v["l2"], v["h2"], e(v["note"])),
+        table,
+        '<section class="wide"><div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div></section>",
+        cta_end()]) + GLIDE_JS
+    write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], head=head)
+
+
 def clauses():
     """Move 35 (18 Dec 2026): AI clauses an officer pastes into a tender, Copy all, a plain text file and a prefilled request."""
     c = S["clauses"]
@@ -681,6 +719,13 @@ def main():
                 definition(lang)
     if "clauses" in S:
         clauses()
+    if "register" in S:
+        register()
+    if "glossary" in S:
+        glossary()
+        for lang in S.get("langs", []):
+            if "glossary_" + lang in S:
+                glossary(lang)
     deploy_pages()
     platform_pages()
     blog()
