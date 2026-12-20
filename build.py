@@ -565,9 +565,10 @@ def register():
     v = S["register"]
     url = ORIGIN + v["path"]
     ms = [m for m in S["models"] if m.get("origin") == v["origin"]]
-    rows = "".join(f'<tr><td><a href="/deploy/{m["slug"]}/"><b>{e(m["name"])}</b></a></td><td>{e(m["maker"])}</td><td>{e(m["size"])}</td><td>{e(m["licence"])}</td>'
-                   f'<td class="mono">{e(m["released"])}</td><td><a href="{e(m["src"])}">{e(m.get("src_label", "The maker"))}</a></td></tr>' for m in ms)
-    table = (f'<section class="wide"><div class="reg"><table><thead><tr>{"".join(f"<th>{e(h)}</th>" for h in v["head"])}</tr></thead><tbody>{rows}</tbody></table>'
+    H = [e(h) for h in v["head"]]
+    rows = "".join(f'<tr><td data-label="{H[0]}"><a href="/deploy/{m["slug"]}/"><b>{e(m["name"])}</b></a></td><td data-label="{H[1]}">{e(m["maker"])}</td><td data-label="{H[2]}">{e(m["size"])}</td><td data-label="{H[3]}">{e(m["licence"])}</td>'
+                   f'<td class="mono" data-label="{H[4]}">{e(m["released"])}</td><td data-label="{H[5]}"><a href="{e(m["src"])}">{e(m.get("src_label", "The maker"))}</a></td></tr>' for m in ms)
+    table = (f'<section class="wide"><div class="reg stack"><table><thead><tr>{"".join(f"<th>{e(h)}</th>" for h in v["head"])}</tr></thead><tbody>{rows}</tbody></table>'
              f'<p class="mono">{e(v["note"])}</p></div></section>')
     head = ld({"@context": "https://schema.org", "@type": "Dataset", "name": v["title"].split(" | ")[0], "description": v["desc"], "url": url, "dateModified": v["date"],
                "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Muhammad Umar"},
