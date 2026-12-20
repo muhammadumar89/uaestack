@@ -80,6 +80,16 @@ The judgment gathered from larger models is distilled into a small model such as
 
 Local model 
 
+### Falcon H1R 7B 
+
+One GPU, two for long reasoning at volume 
+
+Every reasoning trace and every correction a person makes is kept, so the institution builds a record of how its own rules are applied, ready to teach its next model. 
+
+- 
+
+Local model 
+
 ### Falcon OCR 
 
 One GPU, at the site 

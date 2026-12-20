@@ -80,6 +80,16 @@ A small model has little room to guess. Hyper Ontology gives it a compact, exact
 
 Local model 
 
+### Falcon H1R 7B 
+
+One GPU, two for long reasoning at volume 
+
+Its hybrid layers keep long inputs affordable on one GPU, so it can read the rules in the ontology and the records they govern together before it reasons. 
+
+- 
+
+Local model 
+
 ### Falcon OCR 
 
 One GPU, at the site 

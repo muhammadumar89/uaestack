@@ -384,6 +384,31 @@
    "local": "Jais 3 7B is the local track: one GPU, no cloud, no network path out."
   },
   {
+   "slug": "falcon-h1r-7b",
+   "name": "Falcon H1R 7B",
+   "maker": "Technology Innovation Institute",
+   "origin": "United Arab Emirates",
+   "tier": "Local",
+   "released": "January 2026 (announced on Hugging Face on 5 January 2026)",
+   "what": "Falcon H1R 7B is a reasoning model from the Technology Innovation Institute in Abu Dhabi, built on Falcon H1 7B Base with a hybrid of Transformer and Mamba2 layers, and trained for mathematics, programming, instruction following and logic.",
+   "size": "7 billion parameters. The maker's serving command allows a context of up to 262,144 tokens, and the model writes its reasoning before its answer.",
+   "licence": "Falcon LLM License, as stated on the model card.",
+   "hardware": "The maker serves it with vLLM, SGLang or Transformers on a single GPU, and recommends two GPUs for long reasoning with many requests at once. An FP8 version is published.",
+   "hw_short": "One GPU, two for long reasoning at volume",
+   "src": "https://huggingface.co/tiiuae/Falcon-H1R-7B",
+   "src_label": "TII's model card",
+   "cost": [
+    [
+     "The weights are downloadable under the Falcon LLM License.",
+     "https://huggingface.co/tiiuae/Falcon-H1R-7B",
+     "The model card"
+    ]
+   ],
+   "local": "Falcon H1R 7B is the local reasoning model: one GPU at the site works through the hard checks, and nothing leaves the building.",
+   "read": "20 December 2026",
+   "added": "20 December 2026"
+  },
+  {
    "slug": "falcon-ocr",
    "name": "Falcon OCR",
    "maker": "Technology Innovation Institute",
@@ -438,28 +463,32 @@
    "jais-3-375b": "Jais 3 is trained to work as an agent in Arabic: it reads an Arabic contract, calls a tool and hands back the result. Hyper Pragma runs it wherever the records and the people work in Arabic.",
    "jais-3-7b": "Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at the site itself: a terminal, a plant or a control room with no link out.",
    "falcon-ocr": "Falcon OCR reads; it does not decide. Hyper Pragma hands each page it reads to an agent on Jais 3, which drafts the next step for a named officer to approve.",
-   "falcon-perception": "Falcon Perception turns a camera frame and a plain question into a mask for every match, so Hyper Pragma gives an inspection agent eyes at the site and routes what it finds to a named approver."
+   "falcon-perception": "Falcon Perception turns a camera frame and a plain question into a mask for every match, so Hyper Pragma gives an inspection agent eyes at the site and routes what it finds to a named approver.",
+   "falcon-h1r-7b": "Falcon H1R 7B writes its reasoning before its answer, so Hyper Pragma gives it the checks that need working shown: a calculation, a rule applied step by step, and the person approving reads the steps as well as the result."
   },
   "ontology": {
    "k2-horizon-375b": "A context window of 512,000 tokens is only useful if the model knows what it is reading. Hyper Ontology hands K2 Horizon the objects, the links and the legal actions first.",
    "jais-3-375b": "Hyper Ontology names every object in Arabic and in English, so Jais 3 reads the operation in the language of its own records.",
    "jais-3-7b": "A small model has little room to guess. Hyper Ontology gives it a compact, exact description of the operation, which is what lets a small model act correctly.",
    "falcon-ocr": "A scanned permit or inspection sheet becomes useful when its fields land on the right object. Hyper Ontology maps each table Falcon OCR returns to the asset, the site and the work order it describes.",
-   "falcon-perception": "Each mask Falcon Perception returns becomes an observation on an object in the ontology: this valve, this bay, this pallet, so a picture lands on the record it belongs to."
+   "falcon-perception": "Each mask Falcon Perception returns becomes an observation on an object in the ontology: this valve, this bay, this pallet, so a picture lands on the record it belongs to.",
+   "falcon-h1r-7b": "Its hybrid layers keep long inputs affordable on one GPU, so it can read the rules in the ontology and the records they govern together before it reasons."
   },
   "engram": {
    "k2-horizon-375b": "Every plan K2 Horizon drafts and every correction an officer makes is kept. That record is the teaching material for the model you will own.",
    "jais-3-375b": "Corrections arrive in the Arabic your people actually use. Hyper Engram keeps them exactly as they were written.",
    "jais-3-7b": "The judgment gathered from larger models is distilled into a small model such as Jais 3 7B, so a site keeps its expertise on one GPU.",
    "falcon-ocr": "Every correction an officer makes to a read page is kept by Hyper Engram, so the documents of your own institution are read better each month.",
-   "falcon-perception": "Each time an inspector confirms or rejects a mask, Hyper Engram keeps it, so the next inspection of the same asset starts from what was decided."
+   "falcon-perception": "Each time an inspector confirms or rejects a mask, Hyper Engram keeps it, so the next inspection of the same asset starts from what was decided.",
+   "falcon-h1r-7b": "Every reasoning trace and every correction a person makes is kept, so the institution builds a record of how its own rules are applied, ready to teach its next model."
   },
   "noesis": {
    "k2-horizon-375b": "K2 Horizon ships under Apache 2.0 with open weights, so nothing stands between Hyper Noesis and the model.",
    "jais-3-375b": "Jais 3 is released with its checkpoints and training recipes, so Hyper Noesis starts from a model whose making is already on the record.",
    "jais-3-7b": "Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand.",
    "falcon-ocr": "At 270 million parameters under Apache 2.0, the whole model can be opened. Hyper Noesis inspects what it attends to on a page it misread.",
-   "falcon-perception": "Falcon Perception ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand."
+   "falcon-perception": "Falcon Perception ships under Apache 2.0 and is small enough to study closely, which makes it a good first model to open and understand.",
+   "falcon-h1r-7b": "At 7 billion parameters with open weights, Hyper Noesis can inspect it on the institution's own hardware, including the hybrid Mamba2 layers."
   }
  },
  "blog": {

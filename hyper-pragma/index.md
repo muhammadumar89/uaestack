@@ -80,6 +80,16 @@ Jais 3 7B runs on one GPU, so Hyper Pragma places an Arabic speaking agent at th
 
 Local model 
 
+### Falcon H1R 7B 
+
+One GPU, two for long reasoning at volume 
+
+Falcon H1R 7B writes its reasoning before its answer, so Hyper Pragma gives it the checks that need working shown: a calculation, a rule applied step by step, and the person approving reads the steps as well as the result. 
+
+- 
+
+Local model 
+
 ### Falcon OCR 
 
 One GPU, at the site 

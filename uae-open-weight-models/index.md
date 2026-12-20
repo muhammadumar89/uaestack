@@ -18,6 +18,8 @@ Jais 3 375B Institute of Foundation Models, MBZUAI 375 billion parameters in tot
 
 Jais 3 7B Institute of Foundation Models, MBZUAI 7 billion parameters and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0. 15 October 2026 The maker's announcement 
 
+Falcon H1R 7B Technology Innovation Institute 7 billion parameters. The maker's serving command allows a context of up to 262,144 tokens, and the model writes its reasoning before its answer. Falcon LLM License, as stated on the model card. January 2026 (announced on Hugging Face on 5 January 2026) TII's model card 
+
 Falcon OCR Technology Innovation Institute 270 million parameters, one vision and language model that reads the page and writes the text. Apache 2.0. February 2026, version 1.5 in September 2026 Falcon OCR model card 
 
 Falcon Perception Technology Innovation Institute 0.6 billion parameters. A revision post trained by reinforcement learning is published for dense scenes of up to 500 objects in one image. Apache 2.0. February 2026, with a post trained revision dated 19 August 2026 Falcon Perception model card 

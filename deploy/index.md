@@ -18,6 +18,8 @@ Jais 3 375B Institute of Foundation Models, MBZUAI United Arab Emirates Frontier
 
 Jais 3 7B Institute of Foundation Models, MBZUAI United Arab Emirates Local One GPU 15 October 2026 
 
+Falcon H1R 7B Technology Innovation Institute United Arab Emirates Local One GPU, two for long reasoning at volume January 2026 (announced on Hugging Face on 5 January 2026) 
+
 Falcon OCR Technology Innovation Institute United Arab Emirates Local One GPU, at the site February 2026, version 1.5 in September 2026 
 
 Falcon Perception Technology Innovation Institute United Arab Emirates Local One GPU at the site February 2026, with a post trained revision dated 19 August 2026 

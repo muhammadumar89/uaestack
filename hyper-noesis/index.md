@@ -80,6 +80,16 @@ Jais 3 7B ships under Apache 2.0 and is small enough to study closely, which mak
 
 Local model 
 
+### Falcon H1R 7B 
+
+One GPU, two for long reasoning at volume 
+
+At 7 billion parameters with open weights, Hyper Noesis can inspect it on the institution's own hardware, including the hybrid Mamba2 layers. 
+
+- 
+
+Local model 
+
 ### Falcon OCR 
 
 One GPU, at the site 
