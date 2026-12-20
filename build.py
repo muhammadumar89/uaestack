@@ -548,7 +548,7 @@ def glossary(lang="en"):
     """Move 39 (20 Dec 2026): twelve terms of the country's sovereign AI, one sentence each, DefinedTermSet data; one page per language."""
     v = S["glossary"] if lang == "en" else S["glossary_" + lang]
     url = ORIGIN + v["path"]
-    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", __import__("unicodedata").normalize("NFKD", t).encode("ascii", "ignore").decode().lower()).strip("-")
     items = "".join(f'<h3 id="{slug(t)}">{e(t)}</h3><p>{e(dfn)}</p>' for t, dfn in v["terms"])
     head = ld({"@context": "https://schema.org", "@type": "DefinedTermSet", "name": v["set_name"], "url": url, "inLanguage": lang, "dateModified": v["date"],
                "author": {"@type": "Person", "name": "Muhammad Umar"}, "publisher": {"@type": "Organization", "name": STACK, "url": ORIGIN},
