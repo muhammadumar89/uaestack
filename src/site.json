@@ -261,6 +261,10 @@
    [
     "/blog/",
     "The blog"
+   ],
+   [
+    "/uae-sovereign-ai/arabic/",
+    "Arabic open weight models"
    ]
   ]
  },
@@ -599,6 +603,89 @@
    [
     "/deploy/releases/",
     "The release record"
+   ],
+   [
+    "/uae-sovereign-ai/arabic/",
+    "Arabic, model by model"
+   ]
+  ]
+ },
+ "arabic": {
+  "path": "/uae-sovereign-ai/arabic/",
+  "title": "Arabic Open Weight Models Made in the Emirates | UAE Stack",
+  "desc": "Which open weight models made in the Emirates serve Arabic and its dialects, one row each with what the maker's own page says, read 21 December 2026.",
+  "date": "2026-12-21",
+  "kicker": "Arabic",
+  "h1": "Arabic open weight models made in the Emirates.",
+  "lead": "An Emirati institution works in Arabic first. These are the open weight models made in the Emirates whose makers say they serve Arabic, one row each, with what the maker's own page says and the date it was read.",
+  "l2": "The register",
+  "h2": "Arabic, <em>model by model.</em>",
+  "l2_lead": "Each row was read on the maker's own page on 21 December 2026. A model whose maker's page does not name Arabic is not listed, however it may perform.",
+  "head": [
+   "Model",
+   "Maker",
+   "What the maker says about Arabic",
+   "Sizes",
+   "Released",
+   "Source"
+  ],
+  "rows": [
+   {
+    "name": "Jais 3",
+    "link": "/deploy/jais-3-7b/",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "arabic": "Arabic centric models trained to work as agents in Arabic; Emirati and Egyptian Arabic, poetry and Islamic knowledge are tested in the maker's evaluation suite.",
+    "sizes": "Six sizes from 0.9 billion to 375 billion parameters; a context window of 512,000 tokens (128,000 for the smallest).",
+    "date": "15 October 2026",
+    "src": "https://ifm.ai/blog/jais3/",
+    "src_label": "IFM, Jais 3"
+   },
+   {
+    "name": "Jais 3 375B",
+    "link": "/deploy/jais-3-375b/",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "arabic": "The largest Jais 3 size, built on K2 Horizon; works in Arabic, several Arabic dialects and English.",
+    "sizes": "375 billion parameters in total, 23 billion active.",
+    "date": "15 October 2026",
+    "src": "https://ifm.ai/blog/jais3/",
+    "src_label": "IFM, Jais 3"
+   },
+   {
+    "name": "K2 Horizon 375B",
+    "link": "/deploy/k2-horizon-375b/",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "arabic": "The open model family Jais 3 is built on; works in English, Arabic and more than 30 other languages.",
+    "sizes": "375 billion parameters in total, 23 billion active; a context window of 512,000 tokens.",
+    "date": "2026",
+    "src": "https://docs.ifm.ai/docs/model-catalog.md",
+    "src_label": "IFM model catalogue"
+   },
+   {
+    "name": "Falcon H1",
+    "maker": "Technology Innovation Institute",
+    "arabic": "Arabic is one of the eighteen languages listed on the model card.",
+    "sizes": "0.5, 1.5, 3, 7 and 34 billion parameters, base and instruct; Falcon LLM License.",
+    "date": "1 May 2025",
+    "src": "https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct",
+    "src_label": "TII on Hugging Face"
+   }
+  ],
+  "note": "Read on the makers' pages on 21 December 2026. Falcon H1 has no Deploy page yet; ask for a deployment and we write one. Makers are named as makers only.",
+  "l3": "How we deploy it",
+  "h3": "Arabic records, <em>inside the institution.</em>",
+  "l3_lead": "The model runs on hardware the institution holds in the Emirates. Hyper Ontology writes down the operation's own Arabic terms, and every decision that matters is approved by a named person, on the record.",
+  "next": [
+   [
+    "/uae-sovereign-ai/",
+    "UAE sovereign AI"
+   ],
+   [
+    "/uae-open-weight-models/",
+    "Open weight models made in the Emirates"
+   ],
+   [
+    "/contact/?start=Deploy%3A%20an%20Arabic%20open%20weight%20model",
+    "Request a deployment"
    ]
   ]
  }

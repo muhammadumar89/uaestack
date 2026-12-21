@@ -607,6 +607,54 @@ def clauses():
     write(c["path"], c["title"], c["desc"], body, active=S["sov"]["path"])
 
 
+def chooser(lang="en"):
+    """Move 44 (21 Dec 2026): a guided choice in the browser; four questions point to one model on /deploy/, with the reason from that model's own facts; one page per language."""
+    v = S["chooser"] if lang == "en" else S["chooser_" + lang]
+    names = {m["slug"]: m["name"] for m in DEPLOY}
+    qs = "".join(f'<li><p class="mono">{i:02d}</p><h3>{e(l)}</h3><p class="rd-a" role="radiogroup" aria-label="{e(l)}">'
+                 + "".join(f'<label><input type="radio" name="ch-{k}" value="{e(val)}"{" checked" if j == 0 else ""}> {e(t)}</label>' for j, (val, t) in enumerate(opts)) + '</p></li>'
+                 for i, (k, l, opts) in enumerate(v["qs"], 1))
+    rules = [{"w": w, "s": sl, "n": names.get(sl, sl), "why": why} for w, sl, why in v["rules"] if sl in names]
+    box = (f'<ol class="steps">{qs}</ol><div id="ch-out" class="faq" aria-live="polite"></div>'
+           f'<div class="cta"><a class="btn dark" id="ch-req" href="/contact/">{e(v["req"])}</a><a class="btn out" id="ch-open" href="/deploy/">{e(v["open"])}</a></div>'
+           f'<noscript><p>{e(v["noscript"])}</p></noscript>')
+    js = ("<script>(function(){var R=" + json.dumps(rules, ensure_ascii=False) + ",K=" + json.dumps([k for k, l, o in v["qs"]]) + ",OK=" + json.dumps(v["out_k"], ensure_ascii=False) + ",ST=" + json.dumps(v["start"]) + ";"
+          "function g(i){return document.getElementById(i)}function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}"
+          "function show(){var a={};K.forEach(function(k){var x=document.querySelector('input[name=ch-'+k+']:checked');a[k]=x?x.value:''});"
+          "var r=R.filter(function(r){return Object.keys(r.w).every(function(k){return a[k]===r.w[k]})})[0]||R[R.length-1];"
+          "g('ch-out').innerHTML='<p class=\"mono\">'+esc(OK)+'</p><h3>'+esc(r.n)+'</h3><p>'+esc(r.why)+'</p>';"
+          "g('ch-open').href='/deploy/'+r.s+'/';g('ch-req').href='/contact/?start='+encodeURIComponent(ST+r.n);g('ch-req').dataset.m=r.s}"
+          "document.querySelectorAll('.rd-a input').forEach(function(x){x.addEventListener('change',show)});"
+          "g('ch-req').addEventListener('click',function(){try{if(window.gtag)gtag('event','deploy_request',{model:this.dataset.m,from:'chooser'})}catch(x){}});show()})();</script>")
+    body = "\n\n".join([
+        hero(v["kicker"], v["h1"], v["lead"]),
+        sec(v["l2"], v["h2"], e(v["q_lead"]), extra=box + js),
+        '<section class="wide"><div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div></section>",
+        cta_end(lang)]) + GLIDE_JS
+    write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], lang=lang)
+
+
+def arabic():
+    """Move 45 (21 Dec 2026): which open weight models made in the country serve Arabic, one row each with what the maker's page says, read that run; makers named as makers only."""
+    v = S["arabic"]
+    H = [e(h) for h in v["head"]]
+    rows = "".join(f'<tr><td data-label="{H[0]}">' + (f'<a href="{e(r["link"])}"><b>{e(r["name"])}</b></a>' if r.get("link") else f'<b>{e(r["name"])}</b>') + f'</td><td data-label="{H[1]}">{e(r["maker"])}</td>'
+                   f'<td data-label="{H[2]}">{e(r["arabic"])}</td><td data-label="{H[3]}">{e(r["sizes"])}</td><td class="mono" data-label="{H[4]}">{e(r["date"])}</td><td data-label="{H[5]}"><a href="{e(r["src"])}">{e(r["src_label"])}</a></td></tr>' for r in v["rows"])
+    table = (f'<section class="wide"><div class="reg stack"><table><thead><tr>{"".join(f"<th>{h}</th>" for h in H)}</tr></thead><tbody>{rows}</tbody></table>'
+             f'<p class="mono">{e(v["note"])}</p></div></section>')
+    head = ld({"@context": "https://schema.org", "@type": "Dataset", "name": v["title"].split(" | ")[0], "description": v["desc"], "url": ORIGIN + v["path"], "dateModified": v["date"],
+               "creator": {"@type": "Person", "name": "Muhammad Umar"}, "publisher": {"@type": "Organization", "name": STACK, "url": ORIGIN},
+               "isBasedOn": sorted({r["src"] for r in v["rows"]}), "variableMeasured": v["head"][1:5]})
+    body = "\n\n".join([
+        hero(v["kicker"], v["h1"], v["lead"]),
+        sec(v["l2"], v["h2"], e(v["l2_lead"])),
+        table,
+        sec(v["l3"], v["h3"], e(v["l3_lead"]), cls="tint"),
+        '<section class="wide"><div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div></section>",
+        cta_end()]) + GLIDE_JS
+    write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], head=head)
+
+
 def about():
     qa = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in S["faq"])
     head = ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in S["faq"]]}) + ld(dict({"@context": "https://schema.org"}, **ORG))
@@ -727,6 +775,13 @@ def main():
         for lang in S.get("langs", []):
             if "glossary_" + lang in S:
                 glossary(lang)
+    if "chooser" in S:
+        chooser()
+        for lang in S.get("langs", []):
+            if "chooser_" + lang in S:
+                chooser(lang)
+    if "arabic" in S:
+        arabic()
     deploy_pages()
     platform_pages()
     blog()
