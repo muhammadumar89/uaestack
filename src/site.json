@@ -330,7 +330,7 @@
    "tier": "Frontier",
    "released": "2026",
    "what": "K2 Horizon is the frontier reasoning series from the Institute of Foundation Models at MBZUAI in Abu Dhabi, built for agentic tool use and long tasks. The 375B model is the largest of six open weight sizes.",
-   "size": "375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages.",
+   "size": "375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. The maker's catalogue, last updated 15 October 2026, lists K2 Horizon in six sizes, from 0.9 billion to 375 billion parameters.",
    "licence": "Apache 2.0.",
    "hardware": "The maker lists SGLang, vLLM, llama.cpp and Ollama for self hosting. Its sister model of the same size, Jais 3 375B, is listed at one node of eight NVIDIA H200 GPUs.",
    "hw_short": "One node of eight data centre GPUs",
@@ -343,7 +343,8 @@
      "The weights"
     ]
    ],
-   "local": "K2 Horizon 375B is a data centre model. The same family ships sizes down to 0.9 billion parameters, and Jais 3 7B runs beside it on one GPU."
+   "local": "K2 Horizon 375B is a data centre model. The same family ships sizes down to 0.9 billion parameters, and Jais 3 7B runs beside it on one GPU.",
+   "read": "22 December 2026"
   },
   {
    "slug": "jais-3-375b",

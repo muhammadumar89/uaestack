@@ -16,13 +16,13 @@ Institute of Foundation Models, MBZUAI. Origin: United Arab Emirates.
 
 ### Size 
 
-375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. 
+375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. The maker's catalogue, last updated 15 October 2026, lists K2 Horizon in six sizes, from 0.9 billion to 375 billion parameters. 
 
 ### Licence 
 
 Apache 2.0. 
 
-Read on 17 December 2026: The maker's model catalogue §02 Hardware 
+Read on 22 December 2026: The maker's model catalogue §02 Hardware 
 
 ## What it runs on. 
 

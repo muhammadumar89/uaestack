@@ -8,7 +8,7 @@ When a new open weight model ships, UAE Stack reads the maker's page, works out 
 
 Added Model Maker Maker's release Source 
 
-17 December 2026 K2 Horizon 375B Institute of Foundation Models, MBZUAI 2026 The maker's model catalogue 
+22 December 2026 K2 Horizon 375B Institute of Foundation Models, MBZUAI 2026 The maker's model catalogue 
 
 17 December 2026 Jais 3 375B Institute of Foundation Models, MBZUAI 15 October 2026 The maker's announcement 
 

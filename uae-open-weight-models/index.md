@@ -12,7 +12,7 @@ Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai a
 
 Model Maker Size Licence Released Source 
 
-K2 Horizon 375B Institute of Foundation Models, MBZUAI 375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. Apache 2.0. 2026 The maker's model catalogue 
+K2 Horizon 375B Institute of Foundation Models, MBZUAI 375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in English, Arabic and more than 30 other languages. The maker's catalogue, last updated 15 October 2026, lists K2 Horizon in six sizes, from 0.9 billion to 375 billion parameters. Apache 2.0. 2026 The maker's model catalogue 
 
 Jais 3 375B Institute of Foundation Models, MBZUAI 375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0, with the checkpoints and training recipes published. 15 October 2026 The maker's announcement 
 
