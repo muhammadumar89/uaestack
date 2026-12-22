@@ -265,6 +265,10 @@
    [
     "/uae-sovereign-ai/arabic/",
     "Arabic open weight models"
+   ],
+   [
+    "/uae-sovereign-ai/ports/",
+    "Sovereign AI for ports"
    ]
   ]
  },
@@ -688,5 +692,154 @@
     "Request a deployment"
    ]
   ]
+ },
+ "sectors": {
+  "ports": {
+   "lang": "en",
+   "path": "/uae-sovereign-ai/ports/",
+   "title": "UAE Sovereign AI for Ports and Free Zones | UAE Stack",
+   "desc": "UAE sovereign AI for port and free zone terminals: the seven layers a terminal in the Emirates holds, a gate event record in the browser, Jais 3 for Arabic records.",
+   "kicker": "Ports",
+   "h1": "UAE sovereign AI for ports.",
+   "lead": "Written for the people who run port and free zone terminals in the Emirates. The seven layers of UAE sovereign AI, applied to the gate, the yard and the berth, and who holds each one.",
+   "l1": "The current state",
+   "h_state": "More than 33,000 vessels <em>a year.</em>",
+   "state": "The country's ports receive more than 33,000 vessels a year, the Ministry of Energy and Infrastructure said at Breakbulk Middle East, <a href=\"https://www.wam.ae/en/article/byl6apn-ministry-energy-and-infrastructure-showcases-uae%E2%80%99s\">the Emirates News Agency reported</a> on 5 February 2026. The ministry put annual container throughput at more than 21 million units, <a href=\"https://www.wam.ae/en/article/bkzrzfn-uae-cementing-its-leadership-maritime-sector\">the Emirates News Agency reported</a> on 2 August 2025.",
+   "l2": "How",
+   "h_rows": "Seven layers, <em>applied to a terminal.</em>",
+   "rows_lead": "Each layer is held by someone. At a sovereign terminal, every holder is the operator, inside the Emirates.",
+   "rows_head": [
+    "Layer",
+    "At a port or free zone terminal",
+    "Who holds it"
+   ],
+   "rows": [
+    [
+     "Compute",
+     "Servers in the terminal's own hall or capacity in the UAE in the operator's name, kept running when the outside link is down.",
+     "The operator"
+    ],
+    [
+     "Models",
+     "Open weight models made in the Emirates, the weights loaded in the UAE, swapped when a better one ships.",
+     "The operator"
+    ],
+    [
+     "Data",
+     "Gate transactions, container holds, yard moves and berth plans, under UAE law.",
+     "The operator, inside its perimeter"
+    ],
+    [
+     "Ontology",
+     "Every gate lane, truck, container, hold, berth and crane written down as code, with the rules that link them.",
+     "The operator, in its own repository"
+    ],
+    [
+     "Agents",
+     "Agents draft the hold release, the yard move and the gate slot; the terminal operations officer approves each one.",
+     "Its own officers, by role"
+    ],
+    [
+     "Memory",
+     "Every hold, release and correction is kept, in Arabic and English, so the next shift and the next model start from it.",
+     "The operator, never the vendor"
+    ],
+    [
+     "Talent",
+     "The operator's own engineers in the UAE read and change every layer, with coding agents beside them.",
+     "The operator's engineers"
+    ]
+   ],
+   "rows_note": "The seven layers are those of UAE sovereign AI on this site. This is a deployment design, written for a terminal in the Emirates.",
+   "l3": "The models",
+   "h_models": "Models made in the Emirates, <em>placed where each fits.</em>",
+   "models_lead": "Facts for each model are on its Deploy page, read on the maker's own card.",
+   "models": [
+    [
+     "jais-3-7b",
+     "Runs on one GPU at the gate: writes each gate event in Arabic and English for the officer to approve, with no connection out."
+    ],
+    [
+     "falcon-ocr",
+     "Reads a photographed delivery order or seal sheet at the gate and returns plain text and tables, so the record starts from the paper the driver hands over."
+    ],
+    [
+     "jais-3-375b",
+     "Runs in the operator's hall in the UAE: answers the officer's questions over months of Arabic and English hold records, with a context window long enough to read them together."
+    ]
+   ],
+   "record": {
+    "l": "The record",
+    "h": "One gate event, <em>kept by the terminal.</em>",
+    "lead": "Fill in one gate event the way an officer would record it. Everything runs in your browser and nothing is sent. In a deployment the agent drafts this line in Arabic and English, a named role approves it, and Hyper Engram keeps it inside the operator's perimeter.",
+    "fields": [
+     {
+      "id": "op",
+      "label": "Gate operation",
+      "options": [
+       "Import pickup",
+       "Export drop off",
+       "Empty return",
+       "Free zone transfer"
+      ]
+     },
+     {
+      "id": "truck",
+      "label": "Truck or appointment",
+      "placeholder": "Appointment number"
+     },
+     {
+      "id": "box",
+      "label": "Container",
+      "placeholder": "Container number"
+     },
+     {
+      "id": "why",
+      "label": "Hold reason",
+      "options": [
+       "None, released",
+       "Customs inspection",
+       "Documents incomplete",
+       "Seal mismatch",
+       "Payment pending",
+       "Other"
+      ]
+     },
+     {
+      "id": "by",
+      "label": "Approved by (role)",
+      "placeholder": "Terminal operations officer"
+     }
+    ],
+    "paper_title": "Gate event record",
+    "empty": "(not entered)",
+    "note": "In a deployment Jais 3 writes this record in Arabic and English, the role above approves it, and the record stays in the UAE.",
+    "prefix": "Port: ",
+    "btn_print": "Print the gate event",
+    "btn_req": "Request a deployment for this terminal",
+    "noscript": "The record needs JavaScript. On paper it is five lines: the operation, the truck, the container, the hold reason and the role that approved it."
+   },
+   "l4": "The value",
+   "h_value": "The operator holds the model of its terminal <em>and the decision.</em>",
+   "value": "Open weight models made in the Emirates on hardware in the UAE, the terminal written down as an ontology the operator owns, and a named officer approving every release.",
+   "next": [
+    [
+     "/contact/?start=Port%3A%20",
+     "Request a deployment"
+    ],
+    [
+     "/uae-sovereign-ai/",
+     "UAE sovereign AI"
+    ],
+    [
+     "/uae-sovereign-ai/arabic/",
+     "Arabic open weight models"
+    ],
+    [
+     "/deploy/jais-3-7b/",
+     "Jais 3 7B"
+    ]
+   ]
+  }
  }
 }

@@ -751,6 +751,46 @@ def outputs():
     print(f"{STACK}: {len(PAGES)} pages, sitemap, llms")
 
 
+def sector(key):
+    """Moves 49 and 50 (22 Dec 2026): one sector page from site.json sectors[key]: the current state with dated sources, the tests or layers applied to the sector, the models that fit (from the Deploy pages), an optional record built in the browser, and what the operator holds."""
+    v = S["sectors"][key]
+    lang = v.get("lang", "en")
+    H = [e(h) for h in v["rows_head"]]
+    rows = "".join("<tr>" + "".join(f'<td data-label="{H[i]}">' + (f"<b>{e(c)}</b>" if i == 0 else e(c)) + "</td>" for i, c in enumerate(r)) + "</tr>" for r in v["rows"])
+    table = f'<div class="reg stack"><table><thead><tr>{"".join(f"<th>{h}</th>" for h in H)}</tr></thead><tbody>{rows}</tbody></table><p class="mono">{e(v["rows_note"])}</p></div>'
+    mods = {m["slug"]: m for m in DEPLOY}
+    ml = "".join(f'<li><p class="mono">{e(mods[sl]["maker"])}</p><h3><a href="/deploy/{sl}/">{e(mods[sl]["name"])}</a></h3><p>{e(line)}</p></li>' for sl, line in v["models"] if sl in mods)
+    parts = [hero(v["kicker"], v["h1"], v["lead"]),
+             sec(v["l1"], v["h_state"], v["state"]),
+             sec(v["l2"], v["h_rows"], e(v["rows_lead"]), extra=table, cls="tint"),
+             sec(v["l3"], v["h_models"], e(v["models_lead"]), extra=f'<ol class="steps">{ml}</ol>')]
+    r = v.get("record")
+    if r:
+        flds = ""
+        for f in r["fields"]:
+            if f.get("options"):
+                inp = f'<select id="rc-{f["id"]}">' + "".join(f"<option>{e(o)}</option>" for o in f["options"]) + "</select>"
+            else:
+                inp = f'<input id="rc-{f["id"]}" type="text" maxlength="40" placeholder="{e(f.get("placeholder", ""))}">'
+            flds += f'<p><label for="rc-{f["id"]}"><b>{e(f["label"])}</b></label><br>{inp}</p>'
+        ids = json.dumps([f["id"] for f in r["fields"]]); labs = json.dumps([f["label"] for f in r["fields"]])
+        box = (f'<div class="builder">{flds}<div id="rc-out" class="rc-paper" aria-live="polite"></div>'
+               f'<div class="cta"><button class="btn dark" id="rc-print" type="button">{e(r["btn_print"])}</button><a class="btn out" id="rc-req" href="/contact/">{e(r["btn_req"])}</a></div></div>'
+               f'<noscript><p>{e(r["noscript"])}</p></noscript>')
+        js = ("<script>(function(){var I=" + ids + ",L=" + labs + ",T=" + json.dumps(r["paper_title"]) + ",N=" + json.dumps(r["note"]) + ",P=" + json.dumps(r["prefix"]) + ",U=" + json.dumps(DOMAIN + v["path"]) + ",X=" + json.dumps(r["empty"]) + ";"
+              "function g(i){return document.getElementById('rc-'+i)}function esc(s){var x=document.createElement('div');x.textContent=s;return x.innerHTML}"
+              "function show(){var h='<p class=\"mono\">'+esc(T)+'</p><ul>';I.forEach(function(i,k){h+='<li><b>'+esc(L[k])+':</b> '+esc(g(i).value||X)+'</li>'});"
+              "h+='</ul><p>'+esc(N)+'</p><p class=\"mono\">'+esc(U)+'</p>';g('out').innerHTML=h;g('req').href='/contact/?start='+encodeURIComponent(P+g(I[0]).value)}"
+              "I.forEach(function(i){g(i).addEventListener('input',show);g(i).addEventListener('change',show)});"
+              "g('print').addEventListener('click',function(){try{if(window.gtag)gtag('event','record_printed')}catch(x){}window.print()});"
+              "g('req').addEventListener('click',function(){try{if(window.gtag)gtag('event','deploy_request',{page:U})}catch(x){}});show()})();</script>")
+        parts.append(sec(r["l"], r["h"], e(r["lead"]), extra=box + js, cls="tint"))
+    parts.append(sec(v["l4"], v["h_value"], e(v["value"]),
+                     extra='<div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div>"))
+    parts.append(cta_end(lang))
+    write(v["path"], v["title"], v["desc"], "\n\n".join(parts) + GLIDE_JS, active=S["sov"]["path"], lang=lang)
+
+
 def main():
     for lang, v in S.get("editions", {}).items():  # paired pages, for hreflang
         for a, b in v:
@@ -782,6 +822,8 @@ def main():
                 chooser(lang)
     if "arabic" in S:
         arabic()
+    for k in S.get("sectors", {}):
+        sector(k)
     deploy_pages()
     platform_pages()
     blog()

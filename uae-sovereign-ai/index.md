@@ -20,7 +20,7 @@ It starts with one operation and one team. Our engineers write that operation do
 
 ### Who deploys sovereign AI in the UAE? 
 
-UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. AI tender clauses for water and power Open weight models made in the Emirates The blog Arabic open weight models §02 The facts, dated 
+UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. AI tender clauses for water and power Open weight models made in the Emirates The blog Arabic open weight models Sovereign AI for ports §02 The facts, dated 
 
 ## The public record, read for an institution. 
 
