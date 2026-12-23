@@ -612,6 +612,10 @@
    [
     "/uae-sovereign-ai/arabic/",
     "Arabic, model by model"
+   ],
+   [
+    "/uae-sovereign-ai/which-model/",
+    "Which model fits your institution"
    ]
   ]
  },
@@ -691,6 +695,10 @@
    [
     "/contact/?start=Deploy%3A%20an%20Arabic%20open%20weight%20model",
     "Request a deployment"
+   ],
+   [
+    "/uae-sovereign-ai/which-model/",
+    "Which model fits your institution"
    ]
   ]
  },
@@ -842,5 +850,160 @@
     ]
    ]
   }
+ },
+ "chooser": {
+  "path": "/uae-sovereign-ai/which-model/",
+  "title": "Which Emirati Open Weight Model to Deploy | UAE Stack",
+  "desc": "Which open weight model made in the Emirates fits your institution: four questions on language, the work, where the data must stay and the hardware, answered in your browser.",
+  "kicker": "Choose a model",
+  "h1": "Which Emirati open weight model fits your institution.",
+  "lead": "Four questions on the language, the work, where the data must stay and the hardware you hold. The answer points to one model made in the Emirates on our Deploy pages, with the reason from its maker's own facts.",
+  "l2": "The questions",
+  "h2": "Four answers, <em>one model.</em>",
+  "q_lead": "Everything runs in your browser and nothing is sent. When you ask for a deployment, the request arrives with the model already named.",
+  "qs": [
+   [
+    "lang",
+    "The language of the work",
+    [
+     [
+      "both",
+      "Arabic and English together"
+     ],
+     [
+      "ar",
+      "Arabic, including dialects"
+     ],
+     [
+      "en",
+      "English"
+     ]
+    ]
+   ],
+   [
+    "task",
+    "The work",
+    [
+     [
+      "text",
+      "Reading, drafting and answering on documents and records"
+     ],
+     [
+      "reason",
+      "Step by step reasoning: calculations, code and logic"
+     ],
+     [
+      "pages",
+      "Turning scanned pages and forms into text and tables"
+     ],
+     [
+      "vision",
+      "Finding objects in camera images"
+     ]
+    ]
+   ],
+   [
+    "sens",
+    "Where the data must stay",
+    [
+     [
+      "dc",
+      "In a data centre in the Emirates that we control"
+     ],
+     [
+      "site",
+      "At the site itself, with no network path out"
+     ]
+    ]
+   ],
+   [
+    "hw",
+    "The hardware you hold",
+    [
+     [
+      "one",
+      "One server with one data centre GPU"
+     ],
+     [
+      "node",
+      "A server node with eight data centre GPUs"
+     ]
+    ]
+   ]
+  ],
+  "rules": [
+   [
+    {
+     "task": "pages"
+    },
+    "falcon-ocr",
+    "Falcon OCR from the Technology Innovation Institute reads a picture of a page and returns plain text, tables as HTML and formulas as LaTeX. At 270 million parameters it runs on one GPU at the site."
+   ],
+   [
+    {
+     "task": "vision"
+    },
+    "falcon-perception",
+    "Falcon Perception from the Technology Innovation Institute finds every object that matches a plain question in an image and returns a mask for each one. At 0.6 billion parameters it runs on one GPU beside the cameras."
+   ],
+   [
+    {
+     "task": "reason",
+     "lang": "en"
+    },
+    "falcon-h1r-7b",
+    "Falcon H1R 7B from the Technology Innovation Institute is trained for mathematics, programming, instruction following and logic, writes its reasoning before its answer, and is served on a single GPU."
+   ],
+   [
+    {
+     "sens": "site"
+    },
+    "jais-3-7b",
+    "Jais 3 7B from the Institute of Foundation Models at MBZUAI is the size of the family meant for local and on premises work: Arabic, several dialects and English, a context window of 512,000 tokens, 18 GB of weights on one GPU."
+   ],
+   [
+    {
+     "hw": "node",
+     "lang": "en"
+    },
+    "k2-horizon-375b",
+    "K2 Horizon 375B from the Institute of Foundation Models at MBZUAI is a frontier reasoning model for agentic tool use and long tasks, with a context window of 512,000 tokens, in English, Arabic and more than 30 other languages."
+   ],
+   [
+    {
+     "hw": "node"
+    },
+    "jais-3-375b",
+    "Jais 3 375B from the Institute of Foundation Models at MBZUAI is trained to work as an agent in Arabic, its dialects and English, with a context window of 512,000 tokens. Its maker lists one node of eight NVIDIA H200 GPUs."
+   ],
+   [
+    {},
+    "jais-3-7b",
+    "Jais 3 7B from the Institute of Foundation Models at MBZUAI works in Arabic, several dialects and English with a context window of 512,000 tokens, and its maker lists one GPU for it."
+   ]
+  ],
+  "out_k": "The model that fits",
+  "open": "Open its Deploy page",
+  "req": "Request this deployment",
+  "start": "Deploy: ",
+  "noscript": "The chooser needs JavaScript. Every Emirati model we deploy is listed on the Deploy page.",
+  "next": [
+   [
+    "/uae-sovereign-ai/",
+    "UAE sovereign AI"
+   ],
+   [
+    "/deploy/",
+    "Every model we deploy"
+   ],
+   [
+    "/uae-open-weight-models/",
+    "The register of Emirati open weight models"
+   ],
+   [
+    "/uae-sovereign-ai/arabic/",
+    "Arabic models"
+   ]
+  ]
  }
 }

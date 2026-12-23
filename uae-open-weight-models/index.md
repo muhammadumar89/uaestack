@@ -24,7 +24,7 @@ Falcon OCR Technology Innovation Institute 270 million parameters, one vision an
 
 Falcon Perception Technology Innovation Institute 0.6 billion parameters. A revision post trained by reinforcement learning is published for dense scenes of up to 500 objects in one image. Apache 2.0. February 2026, with a post trained revision dated 19 August 2026 Falcon Perception model card 
 
-Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs. UAE sovereign AI Every model we deploy The release record Arabic, model by model 
+Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs. UAE sovereign AI Every model we deploy The release record Arabic, model by model Which model fits your institution 
 
 Start here 
 

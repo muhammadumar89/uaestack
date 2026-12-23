@@ -24,7 +24,7 @@ Read on the makers' pages on 21 December 2026. Falcon H1 has no Deploy page yet;
 
 ## Arabic records, inside the institution. 
 
-The model runs on hardware the institution holds in the Emirates. Hyper Ontology writes down the operation's own Arabic terms, and every decision that matters is approved by a named person, on the record. UAE sovereign AI Open weight models made in the Emirates Request a deployment 
+The model runs on hardware the institution holds in the Emirates. Hyper Ontology writes down the operation's own Arabic terms, and every decision that matters is approved by a named person, on the record. UAE sovereign AI Open weight models made in the Emirates Request a deployment Which model fits your institution 
 
 Start here 
 

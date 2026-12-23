@@ -607,6 +607,26 @@ def clauses():
     write(c["path"], c["title"], c["desc"], body, active=S["sov"]["path"])
 
 
+def model_data(lang="en"):
+    """Move 59 (23 Dec 2026): the models on /deploy/ as a machine readable register at /data/<file>, and a dated table on the chooser page.
+    On only when site.json has "data". Revert: git revert the commit that adds this."""
+    v = S.get("data")
+    if not v:
+        return ""
+    if lang == "en":
+        rows = [{"name": m["name"], "maker": m["maker"], "origin": m["origin"], "released": m["released"], "size": m["size"], "licence": m["licence"],
+                 "maker_page": m["src"], "facts_read": m.get("read", DEPLOY_DAY), "deploy_page": f'{ORIGIN}/deploy/{m["slug"]}/'} for m in DEPLOY]
+        os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
+        json.dump({"name": v["name"], "url": f'{ORIGIN}/data/{v["file"]}', "as_of": v["as_of"], "publisher": STACK, "license": "CC BY 4.0",
+                   "source": "each row is read from the maker's own page, linked in maker_page, on the date in facts_read", "models": rows},
+                  open(os.path.join(HERE, "data", v["file"]), "w"), indent=1, ensure_ascii=False)
+    H = [e(h) for h in v["head"][lang]]
+    trs = "".join(f'<tr><td data-label="{H[0]}"><a href="/deploy/{m["slug"]}/"><b>{e(m["name"])}</b></a></td><td data-label="{H[1]}">{e(m["licence"].split(". ")[0].rstrip("."))}</td>'
+                  f'<td class="mono" data-label="{H[2]}">{e(m["released"])}</td><td data-label="{H[3]}"><a href="{e(m["src"])}">{e(m.get("src_label", "The maker"))}</a></td></tr>' for m in DEPLOY)
+    return (f'<section class="wide" id="register"><div class="reg stack"><table><thead><tr>{"".join(f"<th>{h}</th>" for h in H)}</tr></thead><tbody>{trs}</tbody></table>'
+            f'<p class="mono">{e(v["note"][lang])} <a href="/data/{v["file"]}">JSON</a></p></div></section>')
+
+
 def chooser(lang="en"):
     """Move 44 (21 Dec 2026): a guided choice in the browser; four questions point to one model on /deploy/, with the reason from that model's own facts; one page per language."""
     v = S["chooser"] if lang == "en" else S["chooser_" + lang]
@@ -629,6 +649,7 @@ def chooser(lang="en"):
     body = "\n\n".join([
         hero(v["kicker"], v["h1"], v["lead"]),
         sec(v["l2"], v["h2"], e(v["q_lead"]), extra=box + js),
+        model_data(lang),
         '<section class="wide"><div class="cta">' + "".join(f'<a class="btn {"dark" if i == 0 else "out"}" href="{u}">{e(t)}</a>' for i, (u, t) in enumerate(v["next"])) + "</div></section>",
         cta_end(lang)]) + GLIDE_JS
     write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], lang=lang)
@@ -745,6 +766,8 @@ def outputs():
         lines.append(f"- [{title.split(' | ')[0]}]({ORIGIN}{p}index.md): {desc}")
         open(os.path.join(HERE, p.strip("/"), "index.md"), "w").write(f"Canonical: {ORIGIN}{p}\n\n{body}\n")
         full += ["", "---", "", f"Source: {ORIGIN}{p}", "", body]
+    if S.get("data"):
+        lines += ["", "## Data", "", f'- [{S["data"]["name"]} (JSON)]({ORIGIN}/data/{S["data"]["file"]}): {S["data"]["llms"]}']
     lines += ["", "## Contact", "", f"- [Talk to us]({ORIGIN}/contact/)", ""]
     open(os.path.join(HERE, "llms.txt"), "w").write("\n".join(lines))
     open(os.path.join(HERE, "llms-full.txt"), "w").write("\n".join(full) + "\n")

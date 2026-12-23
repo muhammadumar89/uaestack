@@ -345,7 +345,61 @@ Falcon OCR Technology Innovation Institute 270 million parameters, one vision an
 
 Falcon Perception Technology Innovation Institute 0.6 billion parameters. A revision post trained by reinforcement learning is published for dense scenes of up to 500 objects in one image. Apache 2.0. February 2026, with a post trained revision dated 19 August 2026 Falcon Perception model card 
 
-Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs. UAE sovereign AI Every model we deploy The release record Arabic, model by model 
+Read on 20 December 2026 on each maker's page: the IFM model catalogue, ifm.ai and the Technology Innovation Institute on Hugging Face. A new release becomes a row and a deployment page within two runs. UAE sovereign AI Every model we deploy The release record Arabic, model by model Which model fits your institution 
+
+Start here 
+
+## Bring one operation and one team. 
+
+Start with a guided deployment on your own data, inside your own walls, in the Emirates. Request a deployment See what we deploy
+
+---
+
+Source: https://uaestack.com/uae-sovereign-ai/which-model/
+
+Choose a model 
+
+# Which Emirati open weight model fits your institution. 
+
+Four questions on the language, the work, where the data must stay and the hardware you hold. The answer points to one model made in the Emirates on our Deploy pages, with the reason from its maker's own facts. §01 The questions 
+
+## Four answers, one model. 
+
+Everything runs in your browser and nothing is sent. When you ask for a deployment, the request arrives with the model already named. 
+
+- 
+
+01 
+
+### The language of the work 
+
+Arabic and English together Arabic, including dialects English 
+
+- 
+
+02 
+
+### The work 
+
+Reading, drafting and answering on documents and records Step by step reasoning: calculations, code and logic Turning scanned pages and forms into text and tables Finding objects in camera images 
+
+- 
+
+03 
+
+### Where the data must stay 
+
+In a data centre in the Emirates that we control At the site itself, with no network path out 
+
+- 
+
+04 
+
+### The hardware you hold 
+
+One server with one data centre GPU A server node with eight data centre GPUs Request this deployment Open its Deploy page 
+
+The chooser needs JavaScript. Every Emirati model we deploy is listed on the Deploy page. UAE sovereign AI Every model we deploy The register of Emirati open weight models Arabic models 
 
 Start here 
 
@@ -381,7 +435,7 @@ Read on the makers' pages on 21 December 2026. Falcon H1 has no Deploy page yet;
 
 ## Arabic records, inside the institution. 
 
-The model runs on hardware the institution holds in the Emirates. Hyper Ontology writes down the operation's own Arabic terms, and every decision that matters is approved by a named person, on the record. UAE sovereign AI Open weight models made in the Emirates Request a deployment 
+The model runs on hardware the institution holds in the Emirates. Hyper Ontology writes down the operation's own Arabic terms, and every decision that matters is approved by a named person, on the record. UAE sovereign AI Open weight models made in the Emirates Request a deployment Which model fits your institution 
 
 Start here 
 
