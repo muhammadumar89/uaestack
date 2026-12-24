@@ -12,7 +12,7 @@ Added Model Maker Maker's release Source
 
 17 December 2026 Jais 3 375B Institute of Foundation Models, MBZUAI 15 October 2026 The maker's announcement 
 
-17 December 2026 Jais 3 7B Institute of Foundation Models, MBZUAI 15 October 2026 The maker's announcement 
+24 December 2026 Jais 3 7B Institute of Foundation Models, MBZUAI 15 October 2026 The model card 
 
 20 December 2026 Falcon H1R 7B Technology Innovation Institute January 2026 (announced on Hugging Face on 5 January 2026) TII's model card 
 

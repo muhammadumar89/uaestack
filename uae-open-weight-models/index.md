@@ -16,7 +16,7 @@ K2 Horizon 375B Institute of Foundation Models, MBZUAI 375 billion parameters in
 
 Jais 3 375B Institute of Foundation Models, MBZUAI 375 billion parameters in total, 23 billion active, and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0, with the checkpoints and training recipes published. 15 October 2026 The maker's announcement 
 
-Jais 3 7B Institute of Foundation Models, MBZUAI 7 billion parameters and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0. 15 October 2026 The maker's announcement 
+Jais 3 7B Institute of Foundation Models, MBZUAI 7 billion parameters and a context window of 512,000 tokens. It works in Arabic, several Arabic dialects and English. Apache 2.0. 15 October 2026 The model card 
 
 Falcon H1R 7B Technology Innovation Institute 7 billion parameters. The maker's serving command allows a context of up to 262,144 tokens, and the model writes its reasoning before its answer. Falcon LLM License, as stated on the model card. January 2026 (announced on Hugging Face on 5 January 2026) TII's model card 
 

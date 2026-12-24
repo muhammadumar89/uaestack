@@ -381,8 +381,8 @@
    "licence": "Apache 2.0.",
    "hardware": "The maker lists one GPU for this size, at 18 GB of weights in BF16.",
    "hw_short": "One GPU",
-   "src": "https://ifm.ai/blog/jais3/",
-   "src_label": "The maker's announcement",
+   "src": "https://huggingface.co/inception42/Jais-3-7B",
+   "src_label": "The model card",
    "cost": [
     [
      "The weights are free of charge under Apache 2.0.",
@@ -390,7 +390,8 @@
      "The weights"
     ]
    ],
-   "local": "Jais 3 7B is the local track: one GPU, no cloud, no network path out."
+   "local": "Jais 3 7B is the local track: one GPU, no cloud, no network path out.",
+   "read": "24 December 2026"
   },
   {
    "slug": "falcon-h1r-7b",

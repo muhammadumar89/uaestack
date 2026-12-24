@@ -22,7 +22,7 @@ Institute of Foundation Models, MBZUAI. Origin: United Arab Emirates.
 
 Apache 2.0. 
 
-Read on 17 December 2026: The maker's announcement §02 Hardware 
+Read on 24 December 2026: The model card §02 Hardware 
 
 ## What it runs on. 
 
