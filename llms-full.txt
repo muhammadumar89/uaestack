@@ -115,7 +115,149 @@ It starts with one operation and one team. Our engineers write that operation do
 
 ### Who deploys sovereign AI in the UAE? 
 
-UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. AI tender clauses for water and power Open weight models made in the Emirates The blog Arabic open weight models Sovereign AI for ports §02 The facts, dated 
+UAE Stack deploys open weight models, led by those made in the Emirates, inside the institutions of the UAE. Our goal is to help Emirati Sovereign AI win, in the Emirates and around the world. AI tender clauses for water and power Open weight models made in the Emirates The blog Arabic open weight models Sovereign AI for ports §02 The timeline 
+
+## Emirati open weight models, from the first to today. 
+
+Every Falcon, Jais and K2 release with open weights, on one dated line. Each point opens the maker's own page; where we deploy the model, a second link shows how. 
+
+- 
+
+May 2023 
+
+### Falcon 40B and Falcon 7B 
+
+Technology Innovation Institute. The first Falcon models with open weights. 
+
+- 
+
+August 2023 
+
+### Jais 13B 
+
+Inception, with MBZUAI. An Arabic and English model with open weights. 
+
+- 
+
+August 2023 
+
+### Falcon 180B 
+
+Technology Innovation Institute. The largest Falcon of its year, at 180 billion parameters. 
+
+- 
+
+October 2023 
+
+### Jais 30B 
+
+Inception, with MBZUAI. The larger Jais, Arabic and English. 
+
+- 
+
+April 2024 
+
+### K2 
+
+Institute of Foundation Models, MBZUAI. A 65 billion parameter model released with its data and training code. 
+
+- 
+
+May 2024 
+
+### Falcon 2 11B 
+
+Technology Innovation Institute. Falcon 2, with a vision language edition. 
+
+- 
+
+July 2024 
+
+### Falcon Mamba 7B 
+
+Technology Innovation Institute. A state space model in the Falcon line. 
+
+- 
+
+August 2024 
+
+### The Jais family 
+
+Inception, with MBZUAI. Jais from 590 million to 70 billion parameters. 
+
+- 
+
+November 2024 
+
+### Falcon 3 
+
+Technology Innovation Institute. Falcon 3 from 1 billion to 10 billion parameters. 
+
+- 
+
+April 2025 
+
+### Falcon E 
+
+Technology Innovation Institute. Falcon models with 1.58 bit weights, for small machines. 
+
+- 
+
+May 2025 
+
+### Falcon H1 
+
+Technology Innovation Institute. A hybrid attention and state space family, 0.5 billion to 34 billion. 
+
+- 
+
+September 2025 
+
+### K2 Think 
+
+Institute of Foundation Models, MBZUAI. A reasoning model. 
+
+- 
+
+December 2025 
+
+### K2 V2 and Jais 2 
+
+Institute of Foundation Models, MBZUAI; Inception. A new K2 base, and Jais 2 at 8 billion and 70 billion. 
+
+- 
+
+January 2026 
+
+### Falcon H1R 7B 
+
+Technology Innovation Institute. A small reasoning model. How we deploy it 
+
+- 
+
+February 2026 
+
+### Falcon Perception and Falcon OCR 
+
+Technology Innovation Institute. Vision models for seeing and reading documents. How we deploy it 
+
+- 
+
+September 2026 
+
+### K2 Horizon 
+
+Institute of Foundation Models, MBZUAI. A family from 0.9 billion to 375 billion parameters. How we deploy it 
+
+- 
+
+October 2026 
+
+### Jais 3 
+
+Institute of Foundation Models, MBZUAI. Jais 3, announced on 15 October 2026, from 0.9 billion to 375 billion. How we deploy it 
+
+Dates are the month each model's repository opened on the maker's Hugging Face page, or the maker's announcement where it came later. Read 24 December 2026. §03 The facts, dated 
 
 ## The public record, read for an institution. 
 
@@ -153,7 +295,7 @@ MBZUAI's Institute of Foundation Models released K2 Think V2, a 70 billion param
 
 The Institute of Foundation Models released Jais 3, six open Arabic models under Apache 2.0, and says every model in its chain was trained by the institute. Institute of Foundation Models 
 
-Sources read on 17 December 2026. §03 The layers 
+Sources read on 17 December 2026. §04 The layers 
 
 ## Who holds what, layer by layer. 
 
@@ -173,7 +315,7 @@ Agents Software that drafts and acts on its rules Its own officers, by role
 
 Memory What the system learns from decisions and corrections The institution, never the vendor 
 
-Talent The engineers who build and change every layer The institution's own engineers, in the UAE §04 The models 
+Talent The engineers who build and change every layer The institution's own engineers, in the UAE §05 The models 
 
 ## Made in the Emirates, deployed where you are. 
 

@@ -103,6 +103,8 @@ def meta_tags(path, title, desc, lang="en"):
             crumbs.append({"@type": "ListItem", "position": i + 2, "name": name if i == len(parts) - 1 else part.replace("-", " ").title(),
                            "item": ORIGIN + "/" + "/".join(parts[:i + 1]) + "/"})
         out += ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs})
+    if S.get("feed"):  # move 64 (24 Dec 2026): the release feed, linked from every page head
+        out += f'<link rel="alternate" type="application/atom+xml" title="{e(S["feed"]["title"])}" href="{ORIGIN}/deploy/releases/feed.xml">\n'
     return out + GA
 
 
@@ -263,13 +265,48 @@ def sovereign(lang="en"):
     body = "\n\n".join([
         hero(v["kicker"], v["h1"], v["qa"][0][1]),
         sec(v["l1"], v["h_answers"], e(v["qa"][0][1]), extra=f'<div class="faq">{qa}</div>' + ('<div class="cta">' + "".join(f'<a class="btn out" href="{u}">{e(t)}</a>' for u, t in v.get("more", [])) + "</div>" if v.get("more") else ""), sid="answers"),
+        timeline() if (S.get("timeline") and lang == "en") else "",
         sec(v["l2"], v["h_facts"], e(v["facts_lead"]), extra=f'<ol class="steps">{facts}</ol><p class="mono" style="margin-top:18px;font-size:12px">{e(v["facts_read"])}</p>', cls="tint"),
         sec(v["l3"], v["h_layers"], e(v["layers_lead"]),
             extra=f'<div class="reg"><table><thead><tr>{"".join(f"<th>{e(x)}</th>" for x in v["layers_head"])}</tr></thead><tbody>{lay}</tbody></table></div>'),
         sec(v["l4"], v["h_models"], e(v["models_lead"]),
             extra='<div class="cta">' + "".join(f'<a class="btn out" href="/deploy/{m["slug"]}/">{e(m["name"])}</a>' for m in DEPLOY) + f'<a class="btn dark" href="/deploy/">{e(v["deploy_btn"])}</a></div>', cls="tint"),
         plat_block(lang), cta_end(lang)]) + GLIDE_JS
+    if S.get("timeline") and lang == "en":
+        head += timeline_ld()
     write(v["path"], v["title"], v["desc"], body, active=S["sov"]["path"], head=head, lang=lang)
+
+
+def timeline():
+    """Move 65 (24 Dec 2026): a dated line of every open weight release named in site.json timeline, on the sovereign AI page. On only when site.json has timeline.
+    Revert: git revert the commit."""
+    t = S["timeline"]
+    pts = "".join(f'<li><p class="mono">{e(p["when"])}</p><h3><a href="{e(p["url"])}">{e(p["name"])}</a></h3><p>{e(p["maker"])}. {e(p["what"])}'
+                  + (f' <a href="/deploy/{p["deploy"]}/">How we deploy it</a>' if p.get("deploy") else "") + '</p></li>' for p in t["points"])
+    return sec(t["label"], t["h"], e(t["lead"]), extra=f'<ol class="tl" aria-label="{e(t["aria"])}">{pts}</ol><p class="mono" style="margin-top:18px;font-size:12px">{e(t["read"])}</p>', sid="timeline")
+
+
+def timeline_ld():
+    t = S["timeline"]
+    return ld({"@context": "https://schema.org", "@type": "ItemList", "name": t["aria"], "url": ORIGIN + S["sov"]["path"] + "#timeline",
+               "itemListElement": [{"@type": "ListItem", "position": i, "name": f'{p["name"]} ({p["when"]})', "url": p["url"]} for i, p in enumerate(t["points"], 1)]})
+
+
+def feed():
+    """Move 64 (24 Dec 2026): /deploy/releases/feed.xml, an Atom feed with one entry per model added or refreshed. On only when site.json has feed.
+    Revert: git revert the commit."""
+    f = S["feed"]
+    ms = sorted(DEPLOY, key=lambda m: m.get("read", DEPLOY_DAY), reverse=True)
+    iso = lambda d: (d if len(d) > 10 else d + "T00:00:00Z")
+    ents = "".join(f'<entry><title>{e(m["name"])}, by {e(m["maker"])}</title><link href="{ORIGIN}/deploy/{m["slug"]}/"/><id>{ORIGIN}/deploy/{m["slug"]}/</id>'
+                   f'<published>{iso(m.get("added", m.get("read", DEPLOY_DAY)))}</published><updated>{iso(m.get("read", DEPLOY_DAY))}</updated>'
+                   f'<summary>{e(m["what"])} Released by its maker: {e(m["released"])}. Licence: {e(m["licence"])}.</summary></entry>\n' for m in ms)
+    upd = iso(ms[0].get("read", DEPLOY_DAY)) if ms else iso(DEPLOY_DAY)
+    xml = (f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>{e(f["title"])}</title><subtitle>{e(f["subtitle"])}</subtitle>'
+           f'<link href="{ORIGIN}/deploy/releases/feed.xml" rel="self"/><link href="{ORIGIN}/deploy/releases/"/><id>{ORIGIN}/deploy/releases/feed.xml</id>'
+           f'<updated>{upd}</updated><author><name>{e(STACK)}</name></author>\n{ents}</feed>\n')
+    os.makedirs(os.path.join(HERE, "deploy", "releases"), exist_ok=True)
+    open(os.path.join(HERE, "deploy", "releases", "feed.xml"), "w").write(xml)
 
 
 def deploy_pages():
@@ -768,6 +805,8 @@ def outputs():
         full += ["", "---", "", f"Source: {ORIGIN}{p}", "", body]
     if S.get("data"):
         lines += ["", "## Data", "", f'- [{S["data"]["name"]} (JSON)]({ORIGIN}/data/{S["data"]["file"]}): {S["data"]["llms"]}']
+    if S.get("feed"):
+        lines += ["", "## Feed", "", f'- [{S["feed"]["title"]} (Atom)]({ORIGIN}/deploy/releases/feed.xml): {S["feed"]["subtitle"]}']
     lines += ["", "## Contact", "", f"- [Talk to us]({ORIGIN}/contact/)", ""]
     open(os.path.join(HERE, "llms.txt"), "w").write("\n".join(lines))
     open(os.path.join(HERE, "llms-full.txt"), "w").write("\n".join(full) + "\n")
@@ -848,6 +887,8 @@ def main():
     for k in S.get("sectors", {}):
         sector(k)
     deploy_pages()
+    if S.get("feed"):
+        feed()
     platform_pages()
     blog()
     about()

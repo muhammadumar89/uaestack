@@ -1005,5 +1005,150 @@
     "Arabic models"
    ]
   ]
+ },
+ "timeline": {
+  "label": "The timeline",
+  "h": "Emirati open weight models, <em>from the first to today.</em>",
+  "aria": "Timeline of Emirati open weight models",
+  "lead": "Every Falcon, Jais and K2 release with open weights, on one dated line. Each point opens the maker's own page; where we deploy the model, a second link shows how.",
+  "read": "Dates are the month each model's repository opened on the maker's Hugging Face page, or the maker's announcement where it came later. Read 24 December 2026.",
+  "points": [
+   {
+    "when": "May 2023",
+    "name": "Falcon 40B and Falcon 7B",
+    "maker": "Technology Innovation Institute",
+    "what": "The first Falcon models with open weights.",
+    "url": "https://huggingface.co/tiiuae/falcon-40b",
+    "deploy": ""
+   },
+   {
+    "when": "August 2023",
+    "name": "Jais 13B",
+    "maker": "Inception, with MBZUAI",
+    "what": "An Arabic and English model with open weights.",
+    "url": "https://huggingface.co/inception42/jais-13b",
+    "deploy": ""
+   },
+   {
+    "when": "August 2023",
+    "name": "Falcon 180B",
+    "maker": "Technology Innovation Institute",
+    "what": "The largest Falcon of its year, at 180 billion parameters.",
+    "url": "https://huggingface.co/tiiuae/falcon-180B",
+    "deploy": ""
+   },
+   {
+    "when": "October 2023",
+    "name": "Jais 30B",
+    "maker": "Inception, with MBZUAI",
+    "what": "The larger Jais, Arabic and English.",
+    "url": "https://huggingface.co/inception42/jais-30b-v1",
+    "deploy": ""
+   },
+   {
+    "when": "April 2024",
+    "name": "K2",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "what": "A 65 billion parameter model released with its data and training code.",
+    "url": "https://huggingface.co/IFM/K2",
+    "deploy": ""
+   },
+   {
+    "when": "May 2024",
+    "name": "Falcon 2 11B",
+    "maker": "Technology Innovation Institute",
+    "what": "Falcon 2, with a vision language edition.",
+    "url": "https://huggingface.co/tiiuae/falcon-11B",
+    "deploy": ""
+   },
+   {
+    "when": "July 2024",
+    "name": "Falcon Mamba 7B",
+    "maker": "Technology Innovation Institute",
+    "what": "A state space model in the Falcon line.",
+    "url": "https://huggingface.co/tiiuae/falcon-mamba-7b",
+    "deploy": ""
+   },
+   {
+    "when": "August 2024",
+    "name": "The Jais family",
+    "maker": "Inception, with MBZUAI",
+    "what": "Jais from 590 million to 70 billion parameters.",
+    "url": "https://huggingface.co/inception42/jais-family-13b",
+    "deploy": ""
+   },
+   {
+    "when": "November 2024",
+    "name": "Falcon 3",
+    "maker": "Technology Innovation Institute",
+    "what": "Falcon 3 from 1 billion to 10 billion parameters.",
+    "url": "https://huggingface.co/tiiuae/Falcon3-7B-Base",
+    "deploy": ""
+   },
+   {
+    "when": "April 2025",
+    "name": "Falcon E",
+    "maker": "Technology Innovation Institute",
+    "what": "Falcon models with 1.58 bit weights, for small machines.",
+    "url": "https://huggingface.co/tiiuae/Falcon-E-3B-Instruct",
+    "deploy": ""
+   },
+   {
+    "when": "May 2025",
+    "name": "Falcon H1",
+    "maker": "Technology Innovation Institute",
+    "what": "A hybrid attention and state space family, 0.5 billion to 34 billion.",
+    "url": "https://huggingface.co/tiiuae/Falcon-H1-34B-Instruct",
+    "deploy": ""
+   },
+   {
+    "when": "September 2025",
+    "name": "K2 Think",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "what": "A reasoning model.",
+    "url": "https://huggingface.co/IFM/K2-Think",
+    "deploy": ""
+   },
+   {
+    "when": "December 2025",
+    "name": "K2 V2 and Jais 2",
+    "maker": "Institute of Foundation Models, MBZUAI; Inception",
+    "what": "A new K2 base, and Jais 2 at 8 billion and 70 billion.",
+    "url": "https://huggingface.co/IFM/K2-V2",
+    "deploy": ""
+   },
+   {
+    "when": "January 2026",
+    "name": "Falcon H1R 7B",
+    "maker": "Technology Innovation Institute",
+    "what": "A small reasoning model.",
+    "url": "https://huggingface.co/tiiuae/Falcon-H1R-7B",
+    "deploy": "falcon-h1r-7b"
+   },
+   {
+    "when": "February 2026",
+    "name": "Falcon Perception and Falcon OCR",
+    "maker": "Technology Innovation Institute",
+    "what": "Vision models for seeing and reading documents.",
+    "url": "https://huggingface.co/tiiuae/Falcon-OCR",
+    "deploy": "falcon-ocr"
+   },
+   {
+    "when": "September 2026",
+    "name": "K2 Horizon",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "what": "A family from 0.9 billion to 375 billion parameters.",
+    "url": "https://huggingface.co/IFM/K2-Horizon-375B-A23B",
+    "deploy": "k2-horizon-375b"
+   },
+   {
+    "when": "October 2026",
+    "name": "Jais 3",
+    "maker": "Institute of Foundation Models, MBZUAI",
+    "what": "Jais 3, announced on 15 October 2026, from 0.9 billion to 375 billion.",
+    "url": "https://ifm.ai/blog/jais3/",
+    "deploy": "jais-3-375b"
+   }
+  ]
  }
 }
